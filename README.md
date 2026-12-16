@@ -15,7 +15,7 @@ Code, data, and results for the manuscript:
 5. [Electricity experiment (31 features)](#electricity-experiment-31-features)
 6. [UCI household experiment](#uci-household-experiment)
 7. [Key results](#key-results)
-8. [LIME local explanations (UCI)](#lime-local-explanations-uci-household-dataset)
+8. [LIME local explanations](#lime-local-explanations)
 9. [Reproducibility notes](#reproducibility-notes)
 10. [Citation](#citation)
 11. [License](#license)
@@ -38,7 +38,7 @@ Each method is run with 10 seeds (1-10). For every run, two configurations are s
 - **Accurate**: the configuration with the lowest validation RMSE.
 - **Compact**: the configuration with the fewest leaves whose validation RMSE is within a tolerance (1%, 2%, or 5%) of the default LightGBM model.
 
-Two datasets are used: an hourly UCI household electricity dataset and an hourly electricity load dataset (final 31-feature set). Explainability is assessed with SHAP feature-importance stability (Spearman rank correlation against the default model) and with LIME local explanations on the UCI dataset.
+Two datasets are used: an hourly UCI household electricity dataset and an hourly electricity load dataset (final 31-feature set). Explainability is assessed with SHAP feature-importance stability (Spearman rank correlation against the default model) and with LIME local explanations on both datasets.
 
 ## Repository structure
 
@@ -89,7 +89,7 @@ Final archives are stored in `final/<method>_seed<k>.csv`, so selection, test ev
 
 ## Electricity experiment (31 features)
 
-- Features: 31 lag, rolling, difference, and calendar features (`features_electricity.csv`, listed in `feature_list.json`).
+- Features: 31 lag, rolling, difference, and calendar features (`features_electricity.csv`, listed in `feature_list.json`; target column `y`).
 - Chronological split: 65% train / 13% validation / 22% test (16,987 / 3,398 / 5,750 rows).
 - Default LightGBM: validation RMSE 4.1473, test RMSE 5.4552, 3,100 leaves.
 - Compact selection tolerance: 1%, 2%, and 5% of the default validation RMSE.
@@ -104,7 +104,7 @@ Final archives are stored in `final/<method>_seed<k>.csv`, so selection, test ev
 | Baselines | `baselines_electricity.csv`, `baselines_other_31feat.csv` |
 | Statistical tests | `vs_default_holm.csv`, `vs_baselines_holm.csv`, `vs_other_models_holm.csv`, `wilcoxon_holm_hv.csv` |
 | Compact model analysis | `compact_threshold_sensitivity.csv`, `compact_tradeoff_test.csv` |
-| Explainability (SHAP) | `shap_stability.csv`, `shap_stability_31feat_full.csv`, `xai_rho_recomputed.csv` |
+| Explainability | `shap_stability.csv`, `shap_stability_31feat_full.csv`, `xai_rho_recomputed.csv`, `lime_check_electricity_31feat.csv` |
 | Robustness | `rolling_electricity_31feat.csv`, `truncation_electricity.csv`, `truncation_wide_electricity.csv` |
 | Latency and size | `latency_electricity.csv`, `latency_all_electricity.csv`, `latency_size_all_electricity.csv` |
 | Figures | `fig_hv_electricity.png/.pdf` (hypervolume), `fig_xai_electricity.png/.pdf` (SHAP share and rank stability) |
@@ -162,24 +162,31 @@ Median per method:
 
 WHO compact has 8 models because two runs have no configuration within the 1% tolerance.
 
-## LIME local explanations (UCI household dataset)
+## LIME local explanations
 
-`results/lime_check_uci.csv` compares LIME local explanations with SHAP on the UCI dataset.
-For each model, 100 test instances (sampled with `RandomState(1)`) were explained with
-`LimeTabularExplainer` (regression mode, 5,000-row training background, `random_state=0`,
-5 features, 2,000 perturbation samples per instance). For every instance, `overlap` is the
-share of the LIME top-5 features that also appear in the SHAP top-5, and `local_r2` is the R2
-of the local LIME surrogate model.
+LIME is used as a complementary local check against SHAP. For each model, 100 test instances (sampled with `RandomState(1)`) were explained with `LimeTabularExplainer` (regression mode, 5,000-row training background, `random_state=0`, 5 features, 2,000 perturbation samples per instance). For every instance, `overlap` is the share of the LIME top-5 features that also appear in the SHAP top-5, and `local_r2` is the R2 of the local LIME surrogate model.
+
+The compared models are the default LightGBM and the MOPSO-WHO (`seq`) compact model of seed 1.
+
+### Electricity, 31 features
+
+File: `results_electricity_31feat/lime_check_electricity_31feat.csv`. The compact model is the MOPSO-WHO seed-1 configuration with the fewest leaves (1,848) within a 2% validation-RMSE tolerance (validation RMSE 4.1270).
+
+| Model | Instances | Top-5 LIME-SHAP overlap (mean ± sd) | LIME local R2 (mean ± sd) | LIME local R2 (median) |
+|---|---|---|---|---|
+| Default LightGBM | 100 | 0.704 ± 0.164 | 0.314 ± 0.206 | 0.327 |
+| MOPSO-WHO compact (seed 1) | 100 | 0.728 ± 0.174 | 0.329 ± 0.227 | 0.359 |
+
+### UCI household
+
+File: `results/lime_check_uci.csv`.
 
 | Model | Instances | Top-5 LIME-SHAP overlap (mean ± sd) | LIME local R2 (mean ± sd) | LIME local R2 (median) |
 |---|---|---|---|---|
 | Default LightGBM | 100 | 0.584 ± 0.152 | 0.245 ± 0.204 | 0.167 |
 | MOPSO-WHO compact (seed 1) | 100 | 0.582 ± 0.161 | 0.242 ± 0.194 | 0.181 |
 
-The compact MOPSO-WHO model and the default model show the same level of LIME-SHAP agreement.
-Local R2 values are low (many instances below 0.2), so LIME explanations should be read as
-approximate local indications rather than faithful local models. LIME was computed for the
-UCI dataset only.
+On both datasets, the compact MOPSO-WHO model shows the same level of LIME-SHAP agreement as the default model. Local R2 values are modest (mean 0.24-0.33), so LIME explanations should be read as approximate local indications rather than faithful local models. Results are based on one compact model (seed 1) per dataset.
 
 ## Reproducibility notes
 
