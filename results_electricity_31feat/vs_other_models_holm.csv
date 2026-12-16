@@ -1,0 +1,7 @@
+a,b,n,mean_a,mean_b,d_pct,p_raw,p_holm
+catboost_v2,lightgbm,10,5.0937,5.2979,-3.8307,0.002,0.0117
+catboost_v2,xgboost,10,5.0937,5.3109,-4.0844,0.002,0.0117
+lightgbm,lightgbm_wide,10,5.2979,5.1922,2.045,0.002,0.0117
+lightgbm_wide,xgboost,10,5.1922,5.3109,-2.2247,0.002,0.0117
+catboost_v2,lightgbm_wide,10,5.0937,5.1922,-1.8912,0.0039,0.0117
+lightgbm,xgboost,10,5.2979,5.3109,-0.2311,0.5566,0.5566

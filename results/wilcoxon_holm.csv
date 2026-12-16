@@ -1,0 +1,16 @@
+pair,median_diff,p_raw,p_holm
+random vs optuna,-0.0538,0.002,0.0293
+random vs nsga2,0.0097,0.3223,1.0
+random vs mopso,-0.0474,0.0039,0.043
+random vs who,-0.0289,0.0371,0.2969
+random vs seq,-0.0383,0.002,0.0293
+optuna vs nsga2,0.0652,0.002,0.0293
+optuna vs mopso,0.0129,0.375,1.0
+optuna vs who,0.0304,0.1055,0.6328
+optuna vs seq,0.0198,0.2754,1.0
+nsga2 vs mopso,-0.0555,0.0039,0.043
+nsga2 vs who,-0.0373,0.0039,0.043
+nsga2 vs seq,-0.0575,0.002,0.0293
+mopso vs who,0.0027,0.5566,1.0
+mopso vs seq,-0.0043,0.625,1.0
+who vs seq,-0.0188,0.0488,0.3418

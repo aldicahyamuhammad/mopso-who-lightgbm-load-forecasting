@@ -1,0 +1,17 @@
+{
+ "LO_RMSE": 3.75,
+ "R_RMSE": 4.354689995695902,
+ "RMSE_HI": 5.889199803703029,
+ "R_LEAF": 6200,
+ "LO_LEAF": 100,
+ "ref_rmse": 4.147323805424668,
+ "ref_leaves": 3100,
+ "ref_test": 5.455175979958879,
+ "RMSE_LO_search": 3.75,
+ "LL": [
+  500,
+  40000
+ ],
+ "LO_RMSE_rule": "round(min val RMSE of 31-feature wide LightGBM pilot, 2)",
+ "n_features": 31
+}

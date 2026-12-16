@@ -1,0 +1,13 @@
+kind,method,n,pct,n_better,p_raw,p_holm
+accurate,mopso,10,0.107,4,0.8457,1.0
+accurate,nsga2,10,-0.0838,7,0.4316,1.0
+accurate,optuna,10,0.3128,3,0.1055,0.6328
+accurate,random,10,0.1517,2,0.1602,0.8008
+accurate,seq,10,0.0894,5,0.6953,1.0
+accurate,who,10,0.1277,4,0.8457,1.0
+compact,mopso,10,1.3477,0,0.002,0.0234
+compact,nsga2,10,1.3253,0,0.002,0.0234
+compact,optuna,10,1.5237,0,0.002,0.0234
+compact,random,10,1.2569,0,0.002,0.0234
+compact,seq,10,1.2802,0,0.002,0.0234
+compact,who,10,1.1887,0,0.002,0.0234
