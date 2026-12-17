@@ -1,0 +1,10 @@
+{
+ "UCI": {
+  "max_abs_test_rmse_diff_vs_stored": 3.6903813338540203e-13,
+  "max_additivity_error": 1.2434497875801753e-14
+ },
+ "Electricity": {
+  "max_abs_test_rmse_diff_vs_stored": 7.636558052581677e-12,
+  "max_additivity_error": 1.5347723092418164e-12
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "10.3390/ai5040120": {
+  "doi": "10.3390/ai5040120",
+  "title": "A Novel Multi-Objective Hybrid Evolutionary-Based Approach for Tuning Machine Learning Models in Short-Term Power Consumption Forecasting",
+  "year": 2024,
+  "journal": "AI",
+  "volume": "5",
+  "issue": "4",
+  "page": "2461-2496",
+  "article": null,
+  "authors": [
+   [
+    "Aleksei",
+    "Vakhnin"
+   ],
+   [
+    "Ivan",
+    "Ryzhikov"
+   ],
+   [
+    "Harri",
+    "Niska"
+   ],
+   [
+    "Mikko",
+    "Kolehmainen"
+   ]
+  ],
+  "update": []
+ },
+ "10.3390/math14020297": {
+  "doi": "10.3390/math14020297",
+  "title": "Consensus and Divergence in Explainable AI (XAI): Evaluating Global Feature-Ranking Consistency with Empirical Evidence from Solar Energy Forecasting",
+  "year": 2026,
+  "journal": "Mathematics",
+  "volume": "14",
+  "issue": "2",
+  "page": "297",
+  "article": null,
+  "authors": [
+   [
+    "Kay Thari",
+    "Thinn"
+   ],
+   [
+    "Waddah",
+    "Saeed"
+   ]
+  ],
+  "update": []
+ },
+ "10.3390/math12213353": {
+  "doi": "10.3390/math12213353",
+  "title": "Hyperparameter Tuning of Load-Forecasting Models Using Metaheuristic Optimization Algorithms\u2014A Systematic Review",
+  "year": 2024,
+  "journal": "Mathematics",
+  "volume": "12",
+  "issue": "21",
+  "page": "3353",
+  "article": null,
+  "authors": [
+   [
+    "Umme",
+    "Mumtahina"
+   ],
+   [
+    "Sanath",
+    "Alahakoon"
+   ],
+   [
+    "Peter",
+    "Wolfs"
+   ]
+  ],
+  "update": []
+ }
+}

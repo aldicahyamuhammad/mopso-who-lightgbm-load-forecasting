@@ -1,0 +1,36 @@
+ seed      val  val_stored     test  test_stored      mae      mape  trees  depth  leaves_nominal
+    1 0.448097    0.448097 0.458488     0.458488 0.315304 38.697266    920      8          235520
+    2 0.448500    0.448500 0.460676     0.460676 0.317008 38.713158    859      8          219904
+    3 0.449998    0.449998 0.460173     0.460173 0.316551 38.717322    764      8          195584
+    4 0.447788    0.447788 0.459666     0.459666 0.317077 38.629282    938      8          240128
+    5 0.448179    0.448179 0.459395     0.459395 0.315537 38.468711    854      8          218624
+    6 0.448718    0.448718 0.461867     0.461867 0.317022 38.656940    898      8          229888
+    7 0.448835    0.448835 0.458624     0.458624 0.315695 38.708220    830      8          212480
+    8 0.447674    0.447674 0.460949     0.460949 0.317190 38.804126    856      8          219136
+    9 0.448717    0.448717 0.459810     0.459810 0.316365 38.659694    909      8          232704
+   10 0.448788    0.448788 0.460048     0.460048 0.316642 38.860000    768      8          196608
+catboost finished in 154 s
+byteshv finished in 3 s
+UCI controls done
+Electricity controls done
+controls finished in 337 s
+UCI trainval done
+Electricity trainval done
+trainval finished in 690 s
+UCI random done 61 s
+UCI optuna done 62 s
+UCI nsga2 done 109 s
+UCI mopso done 69 s
+UCI who done 57 s
+UCI seq done 79 s
+Electricity random done 23 s
+Electricity optuna done 27 s
+Electricity nsga2 done 40 s
+Electricity mopso done 27 s
+Electricity who done 25 s
+Electricity seq done 32 s
+max |val refit - stored|: 0.0
+testfront finished in 612 s
+UCI default test RMSE 0.4688540079274437 union front size val/test
+Electricity default test RMSE 5.455175979958879 union front size val/test
+indicators finished in 4 s
