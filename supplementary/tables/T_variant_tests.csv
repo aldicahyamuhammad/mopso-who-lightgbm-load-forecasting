@@ -1,0 +1,6 @@
+family,a,b,median_diff,a_wins,p_raw,p_holm
+Electricity: variant vs MOPSO-WHO,seq_arch,seq,-4.2642797612457706e-07,3,0.84375,1.0
+Electricity: variant vs MOPSO-WHO,seq_dup,seq,0.0,0,0.25,0.75
+Electricity: variant vs MOPSO-WHO,seq_ap,seq,-0.0011007745606287922,2,0.7421875,1.0
+Electricity: archive+dedup vs others,seq_ap,mopso,-0.011259365047490047,3,0.375,0.375
+Electricity: archive+dedup vs others,seq_ap,optuna,-0.0756945079689884,0,0.001953125,0.00390625

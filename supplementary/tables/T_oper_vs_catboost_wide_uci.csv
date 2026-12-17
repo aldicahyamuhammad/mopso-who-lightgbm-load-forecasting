@@ -1,0 +1,13 @@
+dataset,kind,method,reference,d_pct,p,p_holm
+UCI,accurate,random,"CatBoost, wide",1.0276878189715055,0.001953125,0.01171875
+UCI,accurate,optuna,"CatBoost, wide",1.1904973172641498,0.001953125,0.01171875
+UCI,accurate,nsga2,"CatBoost, wide",0.7902146745504313,0.001953125,0.01171875
+UCI,accurate,mopso,"CatBoost, wide",0.9827117818214083,0.001953125,0.01171875
+UCI,accurate,who,"CatBoost, wide",1.0036012270949901,0.001953125,0.01171875
+UCI,accurate,seq,"CatBoost, wide",0.9650304719514912,0.001953125,0.01171875
+UCI,compact,random,"CatBoost, wide",2.142556063031442,0.001953125,0.01171875
+UCI,compact,optuna,"CatBoost, wide",2.4120902670546163,0.001953125,0.01171875
+UCI,compact,nsga2,"CatBoost, wide",2.211612626794932,0.001953125,0.01171875
+UCI,compact,mopso,"CatBoost, wide",2.234175058863459,0.001953125,0.01171875
+UCI,compact,who,"CatBoost, wide",2.073753918273396,0.001953125,0.01171875
+UCI,compact,seq,"CatBoost, wide",2.1661431813072767,0.001953125,0.01171875
