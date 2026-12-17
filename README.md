@@ -10,12 +10,12 @@ Code, data, and results for the manuscript:
 
 1. [Overview](#overview)
 2. [Repository structure](#repository-structure)
-3. [Setup](#setup)
-4. [How to reproduce](#how-to-reproduce)
-5. [Electricity experiment (31 features)](#electricity-experiment-31-features)
-6. [UCI household experiment](#uci-household-experiment)
-7. [Key results](#key-results)
-8. [LIME local explanations](#lime-local-explanations)
+3. [Supplementary material](#supplementary-material-source-of-the-manuscript-values)
+4. [Setup](#setup)
+5. [How to reproduce](#how-to-reproduce)
+6. [Electricity experiment (31 features)](#electricity-experiment-31-features)
+7. [UCI household experiment](#uci-household-experiment)
+8. [Additional analyses not reported in the manuscript](#additional-analyses-not-reported-in-the-manuscript)
 9. [Reproducibility notes](#reproducibility-notes)
 10. [Citation](#citation)
 11. [License](#license)
@@ -24,21 +24,21 @@ Code, data, and results for the manuscript:
 
 This repository benchmarks six hyperparameter optimizers for LightGBM load forecasting under a matched evaluation budget. Two objectives are minimized: validation RMSE (accuracy) and the total number of leaves (model complexity).
 
-| Key | Method |
-|---|---|
-| `random` | Random search |
-| `optuna` | Bayesian optimization (TPE) |
-| `nsga2` | NSGA-II |
-| `mopso` | Multi-objective particle swarm optimization |
-| `who` | Wild Horse Optimizer |
-| `seq` | Sequential MOPSO-WHO (MOPSO global search followed by WHO local refinement) |
+| Key | Method | Name in the manuscript |
+|---|---|---|
+| `random` | Random search | RS |
+| `optuna` | Multi-objective Bayesian optimization (TPE) | MO-TPE |
+| `nsga2` | NSGA-II | NSGA-II |
+| `mopso` | Multi-objective particle swarm optimization | MOPSO |
+| `who` | Wild Horse Optimizer | WHO |
+| `seq` | Sequential MOPSO-WHO (MOPSO global search followed by WHO local refinement) | MOPSO-WHO |
 
 Each method is run with 10 seeds (1-10). For every run, two configurations are selected from the final archive and evaluated on the held-out test set:
 
 - **Accurate**: the configuration with the lowest validation RMSE.
-- **Compact**: the configuration with the fewest leaves whose validation RMSE is within a tolerance (1%, 2%, or 5%) of the default LightGBM model.
+- **Compact**: the configuration with the fewest leaves whose validation RMSE is within 1% of the default LightGBM validation RMSE. Other tolerances (2% and 5%) appear only in additional analyses.
 
-Two datasets are used: an hourly UCI household electricity dataset and an hourly electricity load dataset (final 31-feature set). Explainability is assessed with SHAP feature-importance stability (Spearman rank correlation against the default model) and with LIME local explanations on both datasets.
+Two datasets are used: an hourly UCI household electricity dataset and an hourly electricity load dataset (final 31-feature set). Explainability is assessed with TreeSHAP feature-importance stability (Spearman rank correlation against the default model). A LIME check is included as an additional analysis that the manuscript does not report.
 
 ## Repository structure
 
@@ -49,14 +49,53 @@ Two datasets are used: an hourly UCI household electricity dataset and an hourly
 | `notebooks/mopso_electricity.ipynb` | Electricity experiment notebook |
 | `mopso_revisi.ipynb` | Earlier snapshot of the main notebook (kept for history) |
 | `results/` | UCI household results (tables, figures, `final/` archives) |
-| `results_electricity_29feat/` | Electricity results with the earlier 29-feature set |
-| `results_electricity_31feat/` | Electricity results with the final 31-feature set (used in the manuscript) |
+| `results_electricity_29feat/` | Electricity results with the earlier 29-feature set (feature-set ablation) |
+| `results_electricity_31feat/` | Electricity results with the final 31-feature set (Colab runs) |
+| `supplementary/` | Supplementary material, figures, scripts, and the tables behind the manuscript values |
+| `supplementary/tables/new_runs/` | Runs made after the Colab experiments (see below) |
 | `requirements.txt` | Pinned package versions |
 | `.gitignore`, `LICENSE` | Repository housekeeping |
 
+## Supplementary material (source of the manuscript values)
+
+The folder `supplementary/` holds the supplementary material of the manuscript: `Supplementary_Material.pdf` and `.docx` (Tables S1 to S7 and Section S1), the six manuscript figures, the scripts, and the tables they write. Several values in the manuscript come from runs made after the Colab experiments: the matched-space XGBoost and CatBoost searches on Electricity, the refits, the rolling-origin re-evaluation, the truncation of the wide models, the latency measurements on a two-core Intel Xeon machine, the SHAP computations, and the diagnostic searches. These runs read every CSV file with `float_precision="round_trip"`. The refits, the rolling-origin re-evaluation, and the truncation of the wide models reproduce the stored Colab values. The matched-space XGBoost and CatBoost searches on Electricity are new searches in the UCI space and differ slightly from the earlier Colab searches. `supplementary/README.md` describes every script and how to run it.
+
+| Manuscript item | Files (paths inside `supplementary/`) |
+|---|---|
+| Table III, Electricity XGBoost and CatBoost (same search spaces as on UCI, Table S7) | `tables/new_runs/xgboost_ucispace_Electricity.csv`, `tables/new_runs/catboost_ucispace_Electricity.csv`, `tables/T_baselines_v3.csv`, `scripts/extra_metrics_and_catboost.py` |
+| Section IV-A, paired tests among the five tuned Electricity references | `tables/T_vs_other_models_elec_v3.csv` |
+| Table IV and Table S3, front indicators | `tables/T_hv_summary.csv`, `tables/T_hv_pairwise_holm.csv`, `tables/T_indicators_summary.csv`, `tables/T_indicators_pairs.csv`, `tables/new_runs/indicators.csv` |
+| Table V, diagnostic searches on Electricity | `tables/new_runs/searches/`, `tables/T_variant_hv.csv`, `tables/T_variant_tests.csv`, `tables/T_budget300_hv.csv`, `tables/T_budget300_tests.csv` |
+| Table VI, operating points | `results/selected_test.csv` and `results_electricity_31feat/selected_test.csv` (Colab), `tables/T_vs_default.csv`, `tables/T_vs_baselines.csv` |
+| Table VII, Figs. 5 and 6, Table S6 (TreeSHAP) | `tables/T_shap_stability_v2.csv`, `tables/T_shap_permodel.csv`, `tables/T_shap_controls.csv`, `tables/T_shap_local_agreement.csv`, `tables/new_runs/shap_rows_seq.npz` |
+| Fig. 3 and Section IV-D, truncated wide models | `tables/new_runs/truncation_electricity.csv`, `tables/T_truncation_uci.csv` |
+| Fig. 4, smallest model within a validation tolerance | `tables/T_tolerance_validation.csv` |
+| Section IV-D, rolling-origin re-evaluation | `tables/new_runs/rolling_origin_electricity.csv`, `tables/T_rolling_uci.csv` |
+| Table S1, operating points against XGBoost and CatBoost | `tables/T_oper_vs_other_models_v3.csv`, `tables/T_oper_vs_catboost_wide_uci.csv` |
+| Table S2, MAE and MAPE | `tables/T_errors_v4.csv`, `tables/T_metric_rank_agreement_v4.csv` |
+| Table S4, refit on training plus validation data | `tables/T_trainval_refit_summary.csv`, `tables/new_runs/trainval_refit.csv` |
+| Table S5, single-thread latency | `tables/new_runs/latency_both.csv` (two-core Intel Xeon, both datasets), `tables/T_latency_uci.csv` (Colab, UCI) |
+
+The folder `tables/new_runs/` also holds intermediate results and checks that support these runs and are not cited by a table: `catboost_uci_wide_metrics.csv`, `extra_metrics.csv`, `hv_bytes.csv`, `testfront_refits.csv`, `shap_importance_all.csv`, `shap_controls_importance.csv`, `shap_check.json`, `new_refs_crossref.json`, and `reviewer_checks.log`.
+
+### Files in the Colab result folders that the manuscript does not use
+
+| File | Reason |
+|---|---|
+| `results_electricity_31feat/rolling_electricity_31feat.csv` | Computed after reading the features with the default pandas float parser, which changes the fitted LightGBM models (first fold of the default model: 5.2123 MW instead of 5.2468 MW). The manuscript uses `supplementary/tables/new_runs/rolling_origin_electricity.csv`. |
+| `results_electricity_31feat/truncation_wide_electricity.csv` | Its 100% rows do not reproduce the stored wide models (test RMSE differs by up to 0.033 MW). The manuscript uses `supplementary/tables/new_runs/truncation_electricity.csv`, whose 100% rows match them exactly. |
+| `results_electricity_31feat/truncation_electricity.csv` | Truncation of the operating points, which the manuscript does not report. |
+| `results_electricity_31feat/latency_electricity.csv`, `latency_all_electricity.csv`, `latency_size_all_electricity.csv` | Measured on Colab. The Electricity latency in the manuscript was measured on the two-core machine (`supplementary/tables/new_runs/latency_both.csv`). |
+| XGBoost rows of `results_electricity_31feat/baselines_other_31feat.csv`, and `vs_other_models_holm.csv` | XGBoost tuned with minimum child weight 1 to 20; the manuscript uses the UCI space (1 to 50) on both datasets. |
+| `results_electricity_31feat/catboost_electricity_max300.csv`, `catboost_matched_31feat.csv` | CatBoost searches in other spaces (seven hyperparameters, or depth up to 10), not the matched space of Table III and Table S7 (iterations up to 300, learning rate, depth 3 to 8, L2 regularization). |
+| `results_electricity_31feat/shap_stability_31feat_full.csv` | Earlier SHAP run (compact mean rho 0.859). The manuscript values equal `xai_rho_recomputed.csv` and `supplementary/tables/T_shap_permodel.csv` (mean rho 0.885 and 0.869). |
+| `results_electricity_31feat/compact_tradeoff_test_BACKUP_salah.csv` | Superseded version computed with the default parser. |
+| `results_electricity_31feat/compact_tradeoff_test.csv`, `results/lime_check_uci.csv`, `results_electricity_31feat/lime_check_electricity_31feat.csv` | Additional analyses (compact tolerances of 2% and 5%, LIME) that the manuscript does not report. |
+| `results_electricity_31feat/fig_hv_electricity.*`, `fig_xai_electricity.*` | Colab figures. The manuscript figures are in `supplementary/figures/`. |
+
 ## Setup
 
-The experiments were run on Google Colab (Python 3). Pinned package versions are listed in [`requirements.txt`](requirements.txt):
+The optimizer searches and most reference-model searches were run on Google Colab (Python 3). The matched-space XGBoost and CatBoost searches on Electricity, the diagnostic searches, and the refit, rolling-origin, truncation, latency, and SHAP runs listed above were run on a two-core machine. Pinned package versions are listed in [`requirements.txt`](requirements.txt):
 
 | Package | Version |
 |---|---|
@@ -82,7 +121,7 @@ pip install -r requirements.txt
 1. Clone the repository or upload it to Google Drive (the notebooks expect a Drive folder named `mopso_revisi`).
 2. Open the notebook in Colab and run the setup cells first (installation, imports, paths).
 3. Load feature files with round-trip float parsing (see [Reproducibility notes](#reproducibility-notes)).
-4. Run the optimizers, selection, SHAP/XAI, and LIME cells in order.
+4. Run the optimizers, selection, and SHAP/XAI cells in order. The LIME cells are optional.
 5. Compare your outputs with the stored files in the results folders.
 
 Final archives are stored in `final/<method>_seed<k>.csv`, so selection, test evaluation, SHAP, and figure steps can be repeated without rerunning the optimizers.
@@ -92,7 +131,7 @@ Final archives are stored in `final/<method>_seed<k>.csv`, so selection, test ev
 - Features: 31 lag, rolling, difference, and calendar features (`features_electricity.csv`, listed in `feature_list.json`; target column `y`).
 - Chronological split: 65% train / 13% validation / 22% test (16,987 / 3,398 / 5,750 rows).
 - Default LightGBM: validation RMSE 4.1473, test RMSE 5.4552, 3,100 leaves.
-- Compact selection tolerance: 1%, 2%, and 5% of the default validation RMSE.
+- Compact selection tolerance in the manuscript: 1% of the default validation RMSE.
 
 ### Files in `results_electricity_31feat/`
 
@@ -109,7 +148,7 @@ Final archives are stored in `final/<method>_seed<k>.csv`, so selection, test ev
 | Latency and size | `latency_electricity.csv`, `latency_all_electricity.csv`, `latency_size_all_electricity.csv` |
 | Figures | `fig_hv_electricity.png/.pdf` (hypervolume), `fig_xai_electricity.png/.pdf` (SHAP share and rank stability) |
 
-`xai_rho_recomputed.csv` holds the Spearman rho per method, seed, and model kind and is the source of the rank-stability panel in `fig_xai_electricity`.
+Not every file in this folder is a source of manuscript values. See [the list of unused files](#files-in-the-colab-result-folders-that-the-manuscript-does-not-use). `xai_rho_recomputed.csv` holds the Spearman rho per method, seed, and model kind and is the source of the rank-stability values in Table VII.
 
 ## UCI household experiment
 
@@ -127,11 +166,15 @@ Results are in `results/`, using `data/hourly_features.csv`.
 | Latency and size | `latency_uci.csv`, `latency_uci_v2.csv`, `latency_unified.csv`, `latency_unified_full.csv`, `latency_vs_leaves.csv`, `size_latency_shap.csv` |
 | Figures | `fig_hv.png/.pdf`, `fig_xai_uci.png/.pdf`, `hv_boxplot_convergence.png` |
 
-## Key results
+The column `p_holm12` in `vs_default_holm.csv` corrects over 12 tests (accurate and compact together). The manuscript corrects within families of six; its values are in `supplementary/tables/T_vs_default.csv`.
 
-### Compact trade-off, Electricity 31 features (median over methods and seeds)
+## Additional analyses not reported in the manuscript
 
-`leaves_ratio` is the leaves of the selected model divided by the default model's 3,100 leaves. `d_test_pct` is the test-RMSE change relative to the default model, in percent.
+The results below come from Colab analyses that the manuscript does not report. They are kept for transparency and do not replace the values in the manuscript tables.
+
+### Compact trade-off at other tolerances, Electricity 31 features (median over methods and seeds)
+
+The manuscript uses the 1% tolerance. `leaves_ratio` is the leaves of the selected model divided by the default model's 3,100 leaves. `d_test_pct` is the test-RMSE change relative to the default model, in percent.
 
 | Validation tolerance | Median leaves ratio | Median test RMSE change (%) |
 |---|---|---|
@@ -144,42 +187,25 @@ Median per method:
 |---|---|---|---|---|
 | MOPSO | 0.470 | -0.033 | 0.387 | 3.105 |
 | NSGA-II | 0.546 | 0.555 | 0.376 | 1.962 |
-| Optuna | 0.295 | 1.724 | 0.263 | 2.999 |
+| Optuna (MO-TPE) | 0.295 | 1.724 | 0.263 | 2.999 |
 | Random | 0.546 | 0.823 | 0.505 | 1.321 |
 | MOPSO-WHO | 0.558 | 0.380 | 0.394 | 2.504 |
 | WHO | 0.562 | 0.851 | 0.504 | 1.081 |
 
-### SHAP rank stability, Electricity 31 features (mean Spearman rho vs. default model)
-
-| Method | Accurate | Compact |
-|---|---|---|
-| MOPSO | 0.880 | 0.883 |
-| NSGA-II | 0.882 | 0.869 |
-| Optuna | 0.883 | 0.890 |
-| Random | 0.879 | 0.862 |
-| MOPSO-WHO | 0.885 | 0.869 |
-| WHO | 0.844 | 0.815 (8 models) |
-
-WHO compact has 8 models because two runs have no configuration within the 1% tolerance.
-
-## LIME local explanations
+### LIME local explanations
 
 LIME is used as a complementary local check against SHAP. For each model, 100 test instances (sampled with `RandomState(1)`) were explained with `LimeTabularExplainer` (regression mode, 5,000-row training background, `random_state=0`, 5 features, 2,000 perturbation samples per instance). For every instance, `overlap` is the share of the LIME top-5 features that also appear in the SHAP top-5, and `local_r2` is the R2 of the local LIME surrogate model.
 
 The compared models are the default LightGBM and the MOPSO-WHO (`seq`) compact model of seed 1.
 
-### Electricity, 31 features
-
-File: `results_electricity_31feat/lime_check_electricity_31feat.csv`. The compact model is the MOPSO-WHO seed-1 configuration with the fewest leaves (1,848) within a 2% validation-RMSE tolerance (validation RMSE 4.1270).
+Electricity, 31 features. File: `results_electricity_31feat/lime_check_electricity_31feat.csv`. The compact model is the MOPSO-WHO seed-1 configuration with the fewest leaves (1,848) within a 2% validation-RMSE tolerance (validation RMSE 4.1270).
 
 | Model | Instances | Top-5 LIME-SHAP overlap (mean ± sd) | LIME local R2 (mean ± sd) | LIME local R2 (median) |
 |---|---|---|---|---|
 | Default LightGBM | 100 | 0.704 ± 0.164 | 0.314 ± 0.206 | 0.327 |
 | MOPSO-WHO compact (seed 1) | 100 | 0.728 ± 0.174 | 0.329 ± 0.227 | 0.359 |
 
-### UCI household
-
-File: `results/lime_check_uci.csv`.
+UCI household. File: `results/lime_check_uci.csv`.
 
 | Model | Instances | Top-5 LIME-SHAP overlap (mean ± sd) | LIME local R2 (mean ± sd) | LIME local R2 (median) |
 |---|---|---|---|---|
@@ -195,7 +221,8 @@ On both datasets, the compact MOPSO-WHO model shows the same level of LIME-SHAP 
 - Models are refit with `subsample_freq=1` and `random_state` equal to the run seed.
 - SHAP importances use `shap.TreeExplainer` on 1,000 test rows sampled with `random_state=0`.
 - Per-seed rho values in `xai_rho_recomputed.csv` differ from earlier stored values, but the method means match.
-- Environment used for the final tables: LightGBM 4.6.0 (Google Colab).
+- Manuscript values for Electricity XGBoost, matched-space CatBoost, rolling origin, truncation, and latency come from `supplementary/tables/new_runs/`, not from the Colab result folders.
+- Environment used for the final tables: LightGBM 4.6.0.
 
 ## Citation
 
