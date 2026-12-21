@@ -37,7 +37,7 @@ def origin_style():
         "xtick.major.width": 0.8, "ytick.major.width": 0.8, "xtick.minor.width": 0.6, "ytick.minor.width": 0.6,
         "xtick.major.pad": 3.5, "ytick.major.pad": 3.5,
         "legend.frameon": True, "legend.edgecolor": "black", "legend.fancybox": False, "legend.framealpha": 1.0,
-        "legend.borderpad": 0.4, "legend.fontsize": 7.5, "lines.linewidth": 1.2, "savefig.dpi": 400})
+        "legend.borderpad": 0.4, "legend.fontsize": 7.5, "lines.linewidth": 1.2, "savefig.dpi": 600})
     for side in ("top", "right"): mpl.rcParams[f"axes.spines.{side}"] = True
 
 def frame(ax, minor_x=True, minor_y=True):

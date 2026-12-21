@@ -6,7 +6,7 @@ import matplotlib as mpl, matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch, Rectangle, FancyArrowPatch, Circle
 
 mpl.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Liberation Sans", "DejaVu Sans"],
-                     "mathtext.fontset": "stixsans", "savefig.dpi": 400})
+                     "mathtext.fontset": "stixsans", "savefig.dpi": 600})
 EDGE = "#3C3C3C"; FS = 7.0; G = 0.015
 COL = {"random": "#7F7F7F", "optuna": "#0072B2", "nsga2": "#009E73", "mopso": "#56B4E9", "who": "#CC79A7", "seq": "#D55E00"}
 W, H = 7.16, 4.11

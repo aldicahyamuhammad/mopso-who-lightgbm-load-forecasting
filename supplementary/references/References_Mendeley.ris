@@ -1,0 +1,889 @@
+TY  - CONF
+AU  - Saleptsis, Marios
+AU  - Mussetta, Marco
+AU  - Leva, Sonia
+TI  - Gradient boosting algorithms for day-ahead residential load forecasting of individual household
+T2  - Proc. Int. Conf. Clean Elect. Power (ICCEP)
+J2  - Proc. Int. Conf. Clean Elect. Power (ICCEP)
+SP  - 975
+EP  - 980
+PY  - 2025
+DO  - 10.1109/ICCEP65222.2025.11143745
+ER  - 
+
+TY  - CONF
+AU  - Abdelfattah, Eman
+AU  - Bowlyn, Kevin
+TI  - Application of machine learning models on individual household electric power consumption
+T2  - Proc. IEEE World AI IoT Congr. (AIIoT)
+J2  - Proc. IEEE World AI IoT Congr. (AIIoT)
+SP  - 143
+EP  - 146
+PY  - 2023
+DO  - 10.1109/AIIoT58121.2023.10174456
+ER  - 
+
+TY  - JOUR
+AU  - Liu, Jin-Xian
+AU  - Leu, Jenq-Shiou
+TI  - LARSI-TPE-XGB: Short-term load forecasting by load-adaptive relative strength index and fusion of tree-structured Parzen estimator and XGBoost
+T2  - IEEE Transactions on Power Delivery
+J2  - IEEE Trans. Power Deliv.
+VL  - 40
+IS  - 3
+SP  - 1318
+EP  - 1330
+PY  - 2025
+DO  - 10.1109/TPWRD.2025.3545638
+ER  - 
+
+TY  - CONF
+AU  - Ke, Guolin
+AU  - Meng, Qi
+AU  - Finley, Thomas
+AU  - Wang, Taifeng
+AU  - Chen, Wei
+AU  - Ma, Weidong
+AU  - Ye, Qiwei
+AU  - Liu, Tie-Yan
+TI  - LightGBM: A highly efficient gradient boosting decision tree
+T2  - Proc. Adv. Neural Inf. Process. Syst. (NeurIPS)
+J2  - Proc. Adv. Neural Inf. Process. Syst. (NeurIPS)
+VL  - 30
+SP  - 3146
+EP  - 3154
+PY  - 2017
+ER  - 
+
+TY  - JOUR
+AU  - Yao, Xiaotong
+AU  - Fu, Xiaoli
+AU  - Zong, Chaofei
+TI  - Short-term load forecasting method based on feature preference strategy and LightGBM-XGboost
+T2  - IEEE Access
+J2  - IEEE Access
+VL  - 10
+SP  - 75257
+EP  - 75268
+PY  - 2022
+DO  - 10.1109/ACCESS.2022.3192011
+ER  - 
+
+TY  - CONF
+AU  - Miao, Yuwang
+AU  - Zhu, Jizhong
+AU  - Dong, Hanjiang
+AU  - Chen, Ziyu
+AU  - Li, Shenglin
+AU  - Wen, Xiyu
+TI  - Short-term load forecasting based on echo state network and LightGBM
+T2  - Proc. IEEE Int. Conf. Predictive Control Elect. Drives Power Electron. (PRECEDE)
+J2  - Proc. IEEE Int. Conf. Predictive Control Elect. Drives Power Electron. (PRECEDE)
+SP  - 1
+EP  - 6
+PY  - 2023
+DO  - 10.1109/PRECEDE57319.2023.10174609
+ER  - 
+
+TY  - JOUR
+AU  - Munir, Sundus
+AU  - Pradhan, Manas Ranjan
+AU  - Abbas, Sagheer
+AU  - Khan, Muhammad Adnan
+TI  - Energy consumption prediction based on LightGBM empowered with eXplainable artificial intelligence
+T2  - IEEE Access
+J2  - IEEE Access
+VL  - 12
+SP  - 91263
+EP  - 91271
+PY  - 2024
+DO  - 10.1109/ACCESS.2024.3418967
+ER  - 
+
+TY  - JOUR
+AU  - Mishra, Lalit Narayan
+AU  - Senapati, Biswaranjan
+AU  - Nayak, Saroj Kumar
+AU  - Rangari, Amit J.
+TI  - Explainable retail demand forecasting: A hybrid LightGBM-SHAP framework for inventory optimization
+T2  - IEEE Access
+J2  - IEEE Access
+VL  - 14
+SP  - 43613
+EP  - 43633
+PY  - 2026
+DO  - 10.1109/ACCESS.2026.3675540
+ER  - 
+
+TY  - JOUR
+AU  - Baqer, Nabaa Riyadh
+AU  - Rashidi-Khazaee, Parviz
+TI  - Residential building energy usage prediction using Bayesian-based optimized XGBoost algorithm
+T2  - IEEE Access
+J2  - IEEE Access
+VL  - 13
+SP  - 36036
+EP  - 36049
+PY  - 2025
+DO  - 10.1109/ACCESS.2025.3544699
+ER  - 
+
+TY  - CONF
+AU  - Xu, Junjie
+AU  - Feng, Yu
+AU  - Alauddin, MD
+AU  - Fan, Wenmin
+TI  - Hyperparameter tuning of LSTM load forecasting model based on segmented Bayesian optimization
+T2  - Proc. 7th Int. Conf. Ind. Artif. Intell. (IAI)
+J2  - Proc. 7th Int. Conf. Ind. Artif. Intell. (IAI)
+SP  - 1
+EP  - 6
+PY  - 2025
+DO  - 10.1109/IAI68403.2025.11277141
+ER  - 
+
+TY  - JOUR
+AU  - Emara, Abdel-Hamid M.
+AU  - Atteia, Ghada
+AU  - Alkhateeb, Jawad Hasan
+TI  - Fine tuning hyperparameters of deep learning models using metaheuristic accelerated particle swarm optimization algorithm
+T2  - IEEE Access
+J2  - IEEE Access
+VL  - 13
+SP  - 134506
+EP  - 134518
+PY  - 2025
+DO  - 10.1109/ACCESS.2025.3591403
+ER  - 
+
+TY  - JOUR
+AU  - Asiri, Mashael M.
+AU  - Aldehim, Ghadah
+AU  - Alotaibi, Faiz Abdullah
+AU  - Alnfiai, Mrim M.
+AU  - Assiri, Mohammed
+AU  - Mahmud, Ahmed
+TI  - Short-term load forecasting in smart grids using hybrid deep learning
+T2  - IEEE Access
+J2  - IEEE Access
+VL  - 12
+SP  - 23504
+EP  - 23513
+PY  - 2024
+DO  - 10.1109/ACCESS.2024.3358182
+ER  - 
+
+TY  - CONF
+AU  - Deng, Bowei
+TI  - Research on short-term power load machine learning prediction model based on hyperparameter optimization
+T2  - Proc. Int. Conf. Electron. Devices, Comput. Sci. (ICEDCS)
+J2  - Proc. Int. Conf. Electron. Devices, Comput. Sci. (ICEDCS)
+SP  - 361
+EP  - 367
+PY  - 2024
+DO  - 10.1109/ICEDCS64328.2024.00070
+ER  - 
+
+TY  - CONF
+AU  - Liu, Shuaiwei
+TI  - Two-stage deep compression for edge load forecasting model deployment
+T2  - Proc. IEEE PES Innov. Smart Grid Technol. Asia (ISGT Asia)
+J2  - Proc. IEEE PES Innov. Smart Grid Technol. Asia (ISGT Asia)
+SP  - 728
+EP  - 733
+PY  - 2025
+DO  - 10.1109/ISGTAsia63446.2025.11431273
+ER  - 
+
+TY  - JOUR
+AU  - Sakuma, Yuiko
+AU  - Nishi, Hiroaki
+TI  - Hierarchical multiobjective distributed deep learning for residential short-term electric load forecasting
+T2  - IEEE Access
+J2  - IEEE Access
+VL  - 10
+SP  - 69950
+EP  - 69962
+PY  - 2022
+DO  - 10.1109/ACCESS.2022.3187687
+ER  - 
+
+TY  - JOUR
+AU  - Lin, Weixuan
+AU  - Wu, Di
+AU  - Jenkin, Michael
+TI  - Electric load forecasting for individual households via spatial-temporal knowledge distillation
+T2  - IEEE Transactions on Power Systems
+J2  - IEEE Trans. Power Syst.
+VL  - 40
+IS  - 1
+SP  - 572
+EP  - 584
+PY  - 2025
+DO  - 10.1109/TPWRS.2024.3393926
+ER  - 
+
+TY  - JOUR
+AU  - Tabanelli, Enrico
+AU  - Tagliavini, Giuseppe
+AU  - Benini, Luca
+TI  - Optimizing random forest-based inference on RISC-V MCUs at the extreme edge
+T2  - IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+J2  - IEEE Trans. Comput.-Aided Design Integr. Circuits Syst.
+VL  - 41
+IS  - 11
+SP  - 4516
+EP  - 4526
+PY  - 2022
+DO  - 10.1109/TCAD.2022.3199903
+ER  - 
+
+TY  - JOUR
+AU  - Daghero, Francesco
+AU  - Burrello, Alessio
+AU  - Macii, Enrico
+AU  - Montuschi, Paolo
+AU  - Poncino, Massimo
+AU  - Jahier Pagliari, Daniele
+TI  - Dynamic decision tree ensembles for energy-efficient inference on IoT edge nodes
+T2  - IEEE Internet of Things Journal
+J2  - IEEE Internet Things J.
+VL  - 11
+IS  - 1
+SP  - 742
+EP  - 757
+PY  - 2024
+DO  - 10.1109/JIOT.2023.3286276
+ER  - 
+
+TY  - CONF
+AU  - Zufiria, Pedro J.
+AU  - Borrajo, Carlos
+AU  - Taibo, Miguel
+TI  - Multi-objective machine training based on Bayesian hyperparameter tuning
+T2  - Proc. Int. Joint Conf. Neural Netw. (IJCNN)
+J2  - Proc. Int. Joint Conf. Neural Netw. (IJCNN)
+SP  - 1
+EP  - 7
+PY  - 2023
+DO  - 10.1109/IJCNN54540.2023.10191772
+ER  - 
+
+TY  - JOUR
+AU  - Liu, Yuqiao
+AU  - Sun, Yanan
+AU  - Xue, Bing
+AU  - Zhang, Mengjie
+AU  - Yen, Gary G.
+AU  - Tan, Kay Chen
+TI  - A survey on evolutionary neural architecture search
+T2  - IEEE Transactions on Neural Networks and Learning Systems
+J2  - IEEE Trans. Neural Netw. Learn. Syst.
+VL  - 34
+IS  - 2
+SP  - 550
+EP  - 570
+PY  - 2023
+DO  - 10.1109/TNNLS.2021.3100554
+ER  - 
+
+TY  - JOUR
+AU  - Xue, Yu
+AU  - Chen, Chen
+AU  - Słowik, Adam
+TI  - Neural architecture search based on a multi-objective evolutionary algorithm with probability stack
+T2  - IEEE Transactions on Evolutionary Computation
+J2  - IEEE Trans. Evol. Comput.
+VL  - 27
+IS  - 4
+SP  - 778
+EP  - 786
+PY  - 2023
+DO  - 10.1109/TEVC.2023.3252612
+ER  - 
+
+TY  - JOUR
+AU  - Deb, K.
+AU  - Pratap, A.
+AU  - Agarwal, S.
+AU  - Meyarivan, T.
+TI  - A fast and elitist multiobjective genetic algorithm: NSGA-II
+T2  - IEEE Transactions on Evolutionary Computation
+J2  - IEEE Trans. Evol. Comput.
+VL  - 6
+IS  - 2
+SP  - 182
+EP  - 197
+PY  - 2002
+DO  - 10.1109/4235.996017
+ER  - 
+
+TY  - JOUR
+AU  - Ozaki, Yoshihiko
+AU  - Tanigaki, Yuki
+AU  - Watanabe, Shuhei
+AU  - Nomura, Masahiro
+AU  - Onishi, Masaki
+TI  - Multiobjective tree-structured Parzen estimator
+T2  - Journal of Artificial Intelligence Research
+J2  - J. Artif. Intell. Res.
+VL  - 73
+SP  - 1209
+EP  - 1250
+PY  - 2022
+DO  - 10.1613/jair.1.13188
+ER  - 
+
+TY  - JOUR
+AU  - Coello Coello, C. A.
+AU  - Pulido, G. T.
+AU  - Lechuga, M. S.
+TI  - Handling multiple objectives with particle swarm optimization
+T2  - IEEE Transactions on Evolutionary Computation
+J2  - IEEE Trans. Evol. Comput.
+VL  - 8
+IS  - 3
+SP  - 256
+EP  - 279
+PY  - 2004
+DO  - 10.1109/TEVC.2004.826067
+ER  - 
+
+TY  - JOUR
+AU  - Naruei, Iraj
+AU  - Keynia, Farshid
+TI  - Wild horse optimizer: A new meta-heuristic algorithm for solving engineering optimization problems
+T2  - Engineering with Computers
+J2  - Eng. Comput.
+VL  - 38
+IS  - Suppl 4
+SP  - 3025
+EP  - 3056
+PY  - 2022
+DO  - 10.1007/s00366-021-01438-z
+ER  - 
+
+TY  - CONF
+AU  - Bin, Shiyang
+AU  - He, Xiucheng
+AU  - Qiu, Yukun
+AU  - Zhao, Jianyong
+AU  - Nian, Heng
+TI  - Multi-objective optimization for wind farm based on improved wild horse optimizer
+T2  - Proc. 3rd Power Syst. Green Energy Conf. (PSGEC)
+J2  - Proc. 3rd Power Syst. Green Energy Conf. (PSGEC)
+SP  - 186
+EP  - 190
+PY  - 2023
+DO  - 10.1109/PSGEC58411.2023.10255956
+ER  - 
+
+TY  - CONF
+AU  - Mondal, Sourav
+AU  - De, Mala
+TI  - Wild horse optimizer based optimal allocation of DG and capacitor bank for unbalanced distribution system in presence of plugged-in EV
+T2  - Proc. IEEE IAS Global Conf. Emerg. Technol. (GlobConET)
+J2  - Proc. IEEE IAS Global Conf. Emerg. Technol. (GlobConET)
+SP  - 423
+EP  - 428
+PY  - 2022
+DO  - 10.1109/GlobConET53749.2022.9872375
+ER  - 
+
+TY  - CONF
+AU  - Aljundi, Abdulghani
+AU  - Abu-Hamad, Jumana
+AU  - Kanan, Awos
+TI  - An adaptive penalty factor approach for cost-emission oriented economic dispatch problem using wild horse optimizer
+T2  - Proc. 8th Int. Symp. Innov. Approaches Smart Technol. (ISAS)
+J2  - Proc. 8th Int. Symp. Innov. Approaches Smart Technol. (ISAS)
+SP  - 1
+EP  - 6
+PY  - 2024
+DO  - 10.1109/ISAS64331.2024.10845361
+ER  - 
+
+TY  - JOUR
+AU  - Deligkaris, Kosmas
+TI  - Particle swarm optimization and random search for convolutional neural architecture search
+T2  - IEEE Access
+J2  - IEEE Access
+VL  - 12
+SP  - 91229
+EP  - 91241
+PY  - 2024
+DO  - 10.1109/ACCESS.2024.3420870
+ER  - 
+
+TY  - JOUR
+AU  - Lundberg, Scott M.
+AU  - Erion, Gabriel
+AU  - Chen, Hugh
+AU  - DeGrave, Alex
+AU  - Prutkin, Jordan M.
+AU  - Nair, Bala
+AU  - Katz, Ronit
+AU  - Himmelfarb, Jonathan
+AU  - Bansal, Nisha
+AU  - Lee, Su-In
+TI  - From local explanations to global understanding with explainable AI for trees
+T2  - Nature Machine Intelligence
+J2  - Nat. Mach. Intell.
+VL  - 2
+IS  - 1
+SP  - 56
+EP  - 67
+PY  - 2020
+DO  - 10.1038/s42256-019-0138-9
+ER  - 
+
+TY  - JOUR
+AU  - Bhandary, Aakash
+AU  - Dobariya, Vruti
+AU  - Yenduri, Gokul
+AU  - Jhaveri, Rutvij H.
+AU  - Gochhait, Saikat
+AU  - Benedetto, Francesco
+TI  - Enhancing household energy consumption predictions through explainable AI frameworks
+T2  - IEEE Access
+J2  - IEEE Access
+VL  - 12
+SP  - 36764
+EP  - 36777
+PY  - 2024
+DO  - 10.1109/ACCESS.2024.3373552
+ER  - 
+
+TY  - JOUR
+AU  - Devanathan, B.
+AU  - Jnana Varshitha, K.
+AU  - Pavan Kumar, L.
+AU  - Lakshmanan, S. A.
+AU  - Krishna Prakash, N.
+TI  - Explainable AI framework using XGBoost with SHAP and LIME for multi-scale household energy forecasting
+T2  - IEEE Access
+J2  - IEEE Access
+VL  - 13
+SP  - 149750
+EP  - 149764
+PY  - 2025
+DO  - 10.1109/ACCESS.2025.3602673
+ER  - 
+
+TY  - JOUR
+AU  - Thu Thu Tun, Ei
+AU  - Chapagain, Kamal
+AU  - Pyae Phyo, Pyae
+AU  - Byun, Yung-Cheol
+AU  - Seng, Vannak
+AU  - Chhom, Panharith
+AU  - Jeenanunta, Chawalit
+TI  - Daily load forecasting using explainable AI-driven method with integrated error correlation
+T2  - IEEE Access
+J2  - IEEE Access
+VL  - 13
+SP  - 207496
+EP  - 207510
+PY  - 2025
+DO  - 10.1109/ACCESS.2025.3640843
+ER  - 
+
+TY  - JOUR
+AU  - Jang, Moonjong
+AU  - Han, Seung-Ho
+AU  - Choi, Ho-Jin
+AU  - An, Byoung-Woong
+TI  - Improving load forecasting with feature selection via XAI and expert-guided prompting
+T2  - IEEE Access
+J2  - IEEE Access
+VL  - 13
+SP  - 216984
+EP  - 217010
+PY  - 2025
+DO  - 10.1109/ACCESS.2025.3637813
+ER  - 
+
+TY  - JOUR
+AU  - Khan, Adam
+AU  - Ali, Asad
+AU  - Khan, Jahangir
+AU  - Ullah, Fasee
+AU  - Faheem, Muhammad
+TI  - Exploring consistent feature selection for software fault prediction: An XAI-based model-agnostic approach
+T2  - IEEE Access
+J2  - IEEE Access
+VL  - 13
+SP  - 75493
+EP  - 75524
+PY  - 2025
+DO  - 10.1109/ACCESS.2025.3558913
+ER  - 
+
+TY  - CONF
+AU  - Airani, Samarth Satish
+AU  - Sinha, Sumana
+AU  - Bhat, Shreya R
+AU  - Deepthi, K.
+TI  - Stability and consistency analysis of SHAP and LIME explanations across machine learning models
+T2  - Proc. 5th Int. Conf. Emerg. Res. Electron., Comput. Sci. Technol. (ICERECT)
+J2  - Proc. 5th Int. Conf. Emerg. Res. Electron., Comput. Sci. Technol. (ICERECT)
+SP  - 1
+EP  - 6
+PY  - 2025
+DO  - 10.1109/ICERECT65215.2025.11378102
+ER  - 
+
+TY  - JOUR
+AU  - Yeu, Vireak
+AU  - Ahn, Hyunchul
+TI  - Temporal consistency and robustness of SHAP explanations for turbofan engine remaining useful life prediction
+T2  - IEEE Access
+J2  - IEEE Access
+VL  - 14
+SP  - 163189
+EP  - 163208
+PY  - 2026
+DO  - 10.1109/ACCESS.2026.3745694
+ER  - 
+
+TY  - JOUR
+AU  - Hooshyar, Danial
+AU  - Yang, Yeongwook
+TI  - Problems with SHAP and LIME in interpretable AI for education: A comparative study of post-hoc explanations and neural-symbolic rule extraction
+T2  - IEEE Access
+J2  - IEEE Access
+VL  - 12
+SP  - 137472
+EP  - 137490
+PY  - 2024
+DO  - 10.1109/ACCESS.2024.3463948
+ER  - 
+
+TY  - JOUR
+AU  - Kaur, Damandeep
+AU  - de Carvalho, Glaucio H. S.
+AU  - Dividino, Renata
+AU  - Woungang, Isaac
+AU  - Anpalagan, Alagan
+TI  - Novel explainable CNN-LightGBM model for smartphone continuous authentication
+T2  - IEEE Access
+J2  - IEEE Access
+VL  - 14
+SP  - 45826
+EP  - 45843
+PY  - 2026
+DO  - 10.1109/ACCESS.2026.3672372
+ER  - 
+
+TY  - CONF
+AU  - Chen, Tianqi
+AU  - Guestrin, Carlos
+TI  - XGBoost: A scalable tree boosting system
+T2  - Proc. 22nd ACM SIGKDD Int. Conf. Knowl. Discov. Data Mining
+J2  - Proc. 22nd ACM SIGKDD Int. Conf. Knowl. Discov. Data Mining
+SP  - 785
+EP  - 794
+PY  - 2016
+DO  - 10.1145/2939672.2939785
+ER  - 
+
+TY  - JOUR
+AU  - Parizad, Ali
+AU  - Hatziadoniu, Constantine
+TI  - Deep learning algorithms and parallel distributed computing techniques for high-resolution load forecasting applying hyperparameter optimization
+T2  - IEEE Systems Journal
+J2  - IEEE Syst. J.
+VL  - 16
+IS  - 3
+SP  - 3758
+EP  - 3769
+PY  - 2022
+DO  - 10.1109/JSYST.2021.3130080
+ER  - 
+
+TY  - JOUR
+AU  - Hameed, Saad
+AU  - Qolomany, Basheer
+AU  - Belhaouari, Samir Brahim
+AU  - Abdallah, Mohamed
+AU  - Qadir, Junaid
+AU  - Al-Fuqaha, Ala
+TI  - Large language model enhanced particle swarm optimization for hyperparameter tuning for deep learning models
+T2  - IEEE Open Journal of the Computer Society
+J2  - IEEE Open J. Comput. Soc.
+VL  - 6
+SP  - 574
+EP  - 585
+PY  - 2025
+DO  - 10.1109/OJCS.2025.3564493
+ER  - 
+
+TY  - CONF
+AU  - Hakyemez, Tugrul Cabir
+AU  - Adar, Omer
+TI  - Evaluating the effectiveness and efficiency of hyperparameter optimization algorithms for short-term electricity load forecasting
+T2  - Proc. Int. Conf. Elect. Comput. Eng. Res. (ICECER)
+J2  - Proc. Int. Conf. Elect. Comput. Eng. Res. (ICECER)
+SP  - 1
+EP  - 6
+PY  - 2025
+DO  - 10.1109/ICECER65523.2025.11400995
+ER  - 
+
+TY  - CONF
+AU  - Adib, Amirhossein
+AU  - Nduka, Onyema S.
+TI  - Hyperparameter optimization techniques for enhanced machine learning energy forecasting: A comparative analysis
+T2  - Proc. 13th Int. Conf. Smart Grid (icSmartGrid)
+J2  - Proc. 13th Int. Conf. Smart Grid (icSmartGrid)
+SP  - 220
+EP  - 224
+PY  - 2025
+DO  - 10.1109/icSmartGrid66138.2025.11071812
+ER  - 
+
+TY  - JOUR
+AU  - Han, Honggui
+AU  - Zhou, Hao
+AU  - Huang, Yanting
+AU  - Hou, Ying
+TI  - Robust multiobjective particle swarm optimization with feedback compensation strategy
+T2  - IEEE Transactions on Cybernetics
+J2  - IEEE Trans. Cybern.
+VL  - 54
+IS  - 2
+SP  - 1062
+EP  - 1074
+PY  - 2024
+DO  - 10.1109/TCYB.2023.3336870
+ER  - 
+
+TY  - JOUR
+AU  - Yafei, Wang
+AU  - Liang, Zhang
+TI  - Improved multi-objective particle swarm optimization algorithm based on area division with application in multi-UAV task assignment
+T2  - IEEE Access
+J2  - IEEE Access
+VL  - 11
+SP  - 123519
+EP  - 123530
+PY  - 2023
+DO  - 10.1109/ACCESS.2023.3328344
+ER  - 
+
+TY  - JOUR
+AU  - Ewees, Ahmed A.
+AU  - Ismail, Fatma H.
+AU  - Ghoniem, Rania M.
+TI  - Wild horse optimizer-based spiral updating for feature selection
+T2  - IEEE Access
+J2  - IEEE Access
+VL  - 10
+SP  - 106258
+EP  - 106274
+PY  - 2022
+DO  - 10.1109/ACCESS.2022.3211263
+ER  - 
+
+TY  - JOUR
+AU  - Shang, Ke
+AU  - Ishibuchi, Hisao
+AU  - He, Linjun
+AU  - Pang, Lie Meng
+TI  - A survey on the hypervolume indicator in evolutionary multiobjective optimization
+T2  - IEEE Transactions on Evolutionary Computation
+J2  - IEEE Trans. Evol. Comput.
+VL  - 25
+IS  - 1
+SP  - 1
+EP  - 20
+PY  - 2021
+DO  - 10.1109/TEVC.2020.3013290
+ER  - 
+
+TY  - CONF
+AU  - Ishibuchi, Hisao
+AU  - Masuda, Hiroyuki
+AU  - Tanigaki, Yuki
+AU  - Nojima, Yusuke
+TI  - Modified distance calculation in generational distance and inverted generational distance
+T2  - Proc. Int. Conf. Evol. Multi-Criterion Optim. (EMO)
+J2  - Proc. Int. Conf. Evol. Multi-Criterion Optim. (EMO)
+SP  - 110
+EP  - 125
+PY  - 2015
+DO  - 10.1007/978-3-319-15892-1_8
+ER  - 
+
+TY  - JOUR
+AU  - Cifci, Ahmet
+TI  - Interpretable prediction of a decentralized smart grid based on machine learning and explainable artificial intelligence
+T2  - IEEE Access
+J2  - IEEE Access
+VL  - 13
+SP  - 36285
+EP  - 36305
+PY  - 2025
+DO  - 10.1109/ACCESS.2025.3543759
+ER  - 
+
+TY  - JOUR
+AU  - Heistrene, Leena
+AU  - Belikov, Juri
+AU  - Baimel, Dmitry
+AU  - Katzir, Liran
+AU  - Machlev, Ram
+AU  - Levy, Kfir
+AU  - Mannor, Shie
+AU  - Levron, Yoash
+TI  - An improved and explainable electricity price forecasting model via SHAP-based error compensation approach
+T2  - IEEE Transactions on Artificial Intelligence
+J2  - IEEE Trans. Artif. Intell.
+VL  - 6
+IS  - 1
+SP  - 159
+EP  - 168
+PY  - 2025
+DO  - 10.1109/TAI.2024.3455313
+ER  - 
+
+TY  - CONF
+AU  - Yadav, Anurag
+AU  - Bathla, Gaurav
+AU  - Wasoon, Vikas
+TI  - Interpretability vs accuracy: Stability using SHAP explanations under noisy training data
+T2  - Proc. 1st Int. Conf. AI, Data Sci., Cyber Secur. Smart Manuf. Sustain. Develop. (ICADCS)
+J2  - Proc. 1st Int. Conf. AI, Data Sci., Cyber Secur. Smart Manuf. Sustain. Develop. (ICADCS)
+SP  - 464
+EP  - 467
+PY  - 2026
+DO  - 10.1109/ICADCS70036.2026.11583120
+ER  - 
+
+TY  - CONF
+AU  - Cuzzocrea, Alfredo
+AU  - Alahy Ratul, Qudrat E
+AU  - Belmerabet, Islam
+AU  - Serra, Edoardo
+TI  - An AI framework for modelling and evaluating attribution methods in enhanced machine learning interpretability
+T2  - Proc. IEEE 47th Annu. Comput., Softw., Appl. Conf. (COMPSAC)
+J2  - Proc. IEEE 47th Annu. Comput., Softw., Appl. Conf. (COMPSAC)
+SP  - 1030
+EP  - 1036
+PY  - 2023
+DO  - 10.1109/COMPSAC57700.2023.00158
+ER  - 
+
+TY  - DATA
+AU  - Hébrail, G.
+AU  - Bérard, A.
+TI  - Individual household electric power consumption
+PB  - UCI Machine Learning Repository
+PY  - 2006
+DO  - 10.24432/C58K54
+ER  - 
+
+TY  - DATA
+AU  - Trindade, A.
+TI  - ElectricityLoadDiagrams20112014
+PB  - UCI Machine Learning Repository
+PY  - 2015
+DO  - 10.24432/C58C86
+ER  - 
+
+TY  - CONF
+AU  - Akiba, T.
+AU  - Sano, S.
+AU  - Yanase, T.
+AU  - Ohta, T.
+AU  - Koyama, M.
+TI  - Optuna: A next-generation hyperparameter optimization framework
+T2  - Proc. 25th ACM SIGKDD Int. Conf. Knowl. Discov. Data Mining
+J2  - Proc. 25th ACM SIGKDD Int. Conf. Knowl. Discov. Data Mining
+SP  - 2623
+EP  - 2631
+PY  - 2019
+DO  - 10.1145/3292500.3330701
+ER  - 
+
+TY  - JOUR
+AU  - Blank, J.
+AU  - Deb, K.
+TI  - Pymoo: Multi-objective optimization in Python
+T2  - IEEE Access
+J2  - IEEE Access
+VL  - 8
+SP  - 89497
+EP  - 89509
+PY  - 2020
+DO  - 10.1109/ACCESS.2020.2990567
+ER  - 
+
+TY  - CONF
+AU  - Kennedy, J.
+AU  - Eberhart, R.
+TI  - Particle swarm optimization
+T2  - Proc. Int. Conf. Neural Netw. (ICNN)
+J2  - Proc. Int. Conf. Neural Netw. (ICNN)
+VL  - 4
+SP  - 1942
+EP  - 1948
+PY  - 1995
+DO  - 10.1109/ICNN.1995.488968
+ER  - 
+
+TY  - JOUR
+AU  - Holm, S.
+TI  - A simple sequentially rejective multiple test procedure
+T2  - Scand. J. Stat. Theory Appl.
+J2  - Scand. J. Stat. Theory Appl.
+VL  - 6
+IS  - 2
+SP  - 65
+EP  - 70
+PY  - 1979
+ER  - 
+
+TY  - CONF
+AU  - Prokhorenkova, L.
+AU  - Gusev, G.
+AU  - Vorobev, A.
+AU  - Dorogush, A. V.
+AU  - Gulin, A.
+TI  - CatBoost: Unbiased boosting with categorical features
+T2  - Proc. Adv. Neural Inf. Process. Syst. (NeurIPS)
+J2  - Proc. Adv. Neural Inf. Process. Syst. (NeurIPS)
+VL  - 31
+SP  - 6638
+EP  - 6648
+PY  - 2018
+ER  - 
+
+TY  - CONF
+AU  - Vigna, Sebastiano
+TI  - A weighted correlation index for rankings with ties
+T2  - Proc. 24th Int. Conf. World Wide Web (WWW)
+J2  - Proc. 24th Int. Conf. World Wide Web (WWW)
+SP  - 1166
+EP  - 1176
+PY  - 2015
+DO  - 10.1145/2736277.2741088
+ER  - 
+
+TY  - JOUR
+AU  - Pang, Yong
+AU  - Wang, Yitang
+AU  - Zhang, Shuai
+AU  - Lai, Xiaonan
+AU  - Sun, Wei
+AU  - Song, Xueguan
+TI  - An expensive many-objective optimization algorithm based on efficient expected hypervolume improvement
+T2  - IEEE Transactions on Evolutionary Computation
+J2  - IEEE Trans. Evol. Comput.
+VL  - 27
+IS  - 6
+SP  - 1822
+EP  - 1836
+PY  - 2023
+DO  - 10.1109/TEVC.2022.3228516
+ER  - 

@@ -9,7 +9,7 @@ f = lambda x, n: f"{x:.{n}f}"
 sg = lambda x: ("+" if x >= 0 else "−") + f"{abs(x):.2f}"
 out = ["# Supplementary Material", "",
        "Multi-Objective Swarm and Bayesian Hyperparameter Optimization of LightGBM for Energy Consumption Forecasting: "
-       "A Matched-Budget Benchmark With SHAP Feature Stability", ""]
+       "A Matched-Budget Benchmark with Shapley Additive Explanation Stability", ""]
 
 # S1: operating points vs XGBoost, CatBoost (matched) and wide CatBoost
 O = rd("T_oper_vs_other_models_v3.csv"); W = rd("T_oper_vs_catboost_wide_uci.csv")
@@ -117,6 +117,67 @@ out += ["## Table S7. Search spaces of the tuned reference models", "",
         "| CatBoost, wide (Electricity) | 200 to 1,000 | depth 3 to 8; learning rate 0.02 to 0.3; L2 regularization 1 to 10; row and feature subsampling 0.5 to 1.0; random strength 0.1 to 10; Bernoulli sampling |",
         "| Ridge regression | – | standardized features; α = 1 (UCI); α = 56.2 (Electricity), selected by validation RMSE from 29 log-spaced values between 10^−3 and 10^4 |",
         ""]
+
+# S8: effect sizes of the Wilcoxon signed-rank tests (written by effect_sizes.py)
+E1 = rd("T_effect_sizes_hv.csv"); E2 = rd("T_effect_sizes_operating_points.csv")
+rf = lambda x: ("+" if x > 0 else ("−" if x < 0 else "")) + f"{abs(x):.2f}"
+out += ["## Table S8. Effect sizes of the Wilcoxon signed-rank tests", "",
+        "Matched-pairs rank-biserial correlation r = (T+ − T−)/(T+ + T−), where T+ and T− are the rank sums of the "
+        "positive and negative nonzero per-seed differences (zero differences are dropped, as in the tests). "
+        "|r| = 1 means that every seed moved in the same direction. Ten seeds per test, eight for the WHO compact "
+        "points on Electricity. The Holm-adjusted *p* values are those of the manuscript.", "",
+        "**(a) Hypervolume in the fixed box on validation data (Table IV).** r > 0: optimizer A reached the larger "
+        "hypervolume.", "",
+        "| A vs. B | UCI, r | UCI, *p* (Holm) | Electricity, r | Electricity, *p* (Holm) |", "|---|---|---|---|---|"]
+for (a_, b_), g in E1.groupby(["a", "b"], sort=False):
+    u = g[g.dataset == "UCI"].iloc[0]; e = g[g.dataset == "Electricity"].iloc[0]
+    out.append(f"| {LAB[a_]} vs. {LAB[b_]} | {rf(u.r_rb)} | {f(u.p_holm, 3)} | {rf(e.r_rb)} | {f(e.p_holm, 3)} |")
+out += ["", "**(b) Test RMSE of the operating points (Table VI).** r < 0: lower test RMSE for the operating point than "
+        "for the default model or the single-objective baseline (narrow: at most 300 trees; wide: at most 1,000 trees).", "",
+        "| Dataset | Points | Optimizer | vs. default | vs. narrow | vs. wide |", "|---|---|---|---|---|---|"]
+for ds in ("UCI", "Electricity"):
+    for kind in ("accurate", "compact"):
+        for m in M:
+            g = E2[(E2.dataset == ds) & (E2.kind == kind) & (E2.method == m)].set_index("comparison").r_rb
+            out.append(f"| {ds} | {kind} | {LAB[m]} | {rf(g['default'])} | {rf(g['narrow'])} | {rf(g['wide'])} |")
+out.append("")
+
+# S9: bootstrap comparisons of TreeSHAP agreement (written by shap_agreement_differences.py)
+RD = rd("T_shap_rho_differences.csv"); RR = rd("T_shap_reseed_vs_tuning.csv")
+def ci(d, lo, hi):
+    """difference [low, high] with three decimals and a typographic minus; an asterisk when the CI excludes zero"""
+    s3 = lambda x: ("−" if x < 0 else "") + f"{abs(x):.3f}"
+    return ("+" if round(d, 3) > 0 else "") + s3(0.0 if round(d, 3) == 0 else d) + f" [{s3(lo)}, {s3(hi)}]" + (" *" if (hi < 0 or lo > 0) else "")
+out += ["## Table S9. Agreement of TreeSHAP importance with the default model: bootstrap comparisons", "",
+        "**(a) Tuned models against the accuracy-only baselines.** Difference in mean Spearman ρ with the default "
+        "model's importance vector (tuned minus baseline) with its 95% percentile bootstrap CI (10,000 resamples of "
+        "the models in each group). Ten models per group (eight for the WHO compact points on Electricity; all six: "
+        "60 and 58). An asterisk marks a CI that excludes zero. Mean ρ of the baselines: UCI narrow " +
+        f"{f(RD[(RD.dataset == 'UCI') & (RD.control == 'narrow')].rho_control.iloc[0], 3)}, wide "
+        f"{f(RD[(RD.dataset == 'UCI') & (RD.control == 'wide')].rho_control.iloc[0], 3)}; Electricity narrow "
+        f"{f(RD[(RD.dataset == 'Electricity') & (RD.control == 'narrow')].rho_control.iloc[0], 3)}, wide "
+        f"{f(RD[(RD.dataset == 'Electricity') & (RD.control == 'wide')].rho_control.iloc[0], 3)}.", "",
+        "| Dataset | Points | Optimizer | Mean ρ | Δ vs. narrow [95% CI] | Δ vs. wide [95% CI] |", "|----|---|----|--|-------|-------|"]
+for ds in ("UCI", "Electricity"):
+    for kind in ("accurate", "compact"):
+        for m in M + ["all"]:
+            g = RD[(RD.dataset == ds) & (RD.kind == kind) & (RD.method == m)].set_index("control")
+            lab = "All six" if m == "all" else LAB[m]
+            out.append(f"| {ds} | {kind} | {lab} | {f(g.rho_tuned.iloc[0], 3)} | "
+                       f"{ci(g.loc['narrow', 'diff'], g.loc['narrow', 'ci_lo'], g.loc['narrow', 'ci_hi'])} | "
+                       f"{ci(g.loc['wide', 'diff'], g.loc['wide', 'ci_lo'], g.loc['wide', 'ci_hi'])} |")
+out += ["", "**(b) A new seed against tuning, MOPSO-WHO points.** Refits: the ten configurations refit with three other "
+        "seeds (30 models), compared with their original fits; tuned: the original fits compared with the default "
+        "model. Distance = 1 − ρ. Paired difference: mean over the ten configurations of (ρ of the refits with the "
+        "original fit, averaged over the three seeds) minus (ρ of the original fit with the default model), with its "
+        "95% percentile bootstrap CI (10,000 resamples of the configurations); a positive value means that a new seed "
+        "moved the explanation less than tuning did.", "",
+        "| Dataset | Points | ρ, refits vs. original | ρ, tuned vs. default | Distance ratio, seed / tuning | Paired difference [95% CI] |",
+        "|----|---|----|----|----|-------|"]
+for r in RR.itertuples():
+    out.append(f"| {r.dataset} | {r.kind} | {f(r.rho_refit_vs_original, 3)} | {f(r.rho_tuned_vs_default, 3)} | "
+               f"{f(r.distance_ratio, 2)} | {ci(r.diff, r.ci_lo, r.ci_hi)} |")
+out.append("")
 
 # S1: methodological details moved from the manuscript
 out += ["## Section S1. Additional methodological details", "",

@@ -1,0 +1,197 @@
+{
+ "UCI_naive_persistence_val": 0.6281006397701435,
+ "UCI_naive_persistence_test": 0.6180838464684749,
+ "UCI_naive_seasonal naive (24 h)_val": 0.8542849642299266,
+ "UCI_naive_seasonal naive (24 h)_test": 0.8201192940318904,
+ "UCI_naive_seasonal naive (168 h)_val": 0.7806604232960477,
+ "UCI_naive_seasonal naive (168 h)_test": 0.831493326151053,
+ "Electricity_naive_persistence_val": 16.668362253550825,
+ "Electricity_naive_persistence_test": 25.183312557838363,
+ "Electricity_naive_seasonal naive (24 h)_val": 14.525517590351733,
+ "Electricity_naive_seasonal naive (24 h)_test": 12.667406802154991,
+ "Electricity_naive_seasonal naive (168 h)_val": 14.207119379983846,
+ "Electricity_naive_seasonal naive (168 h)_test": 22.176417928695418,
+ "UCI_n_features": 54,
+ "Electricity_n_features": 31,
+ "UCI_rows": 33308,
+ "Electricity_rows": 26135,
+ "UCI_friedman_chi2": 29.885714285714272,
+ "UCI_friedman_p": 1.5532478476268815e-05,
+ "Electricity_friedman_chi2": 29.314285714285717,
+ "Electricity_friedman_p": 2.0117191261879897e-05,
+ "Electricity29_friedman_chi2": 20.1142857142857,
+ "Electricity29_friedman_p": 0.001189492225373948,
+ "UCI_sens_boxes": 36,
+ "UCI_sens_top_counts": {
+  "optuna": 27,
+  "who": 9
+ },
+ "UCI_sens_rank_random": [
+  3.9,
+  5.3
+ ],
+ "UCI_sens_rank_optuna": [
+  1.3,
+  2.8
+ ],
+ "UCI_sens_rank_nsga2": [
+  3.5,
+  5.6
+ ],
+ "UCI_sens_rank_mopso": [
+  2.6,
+  3.4
+ ],
+ "UCI_sens_rank_who": [
+  2.4,
+  5.3
+ ],
+ "UCI_sens_rank_seq": [
+  2.3,
+  3.5
+ ],
+ "Electricity_sens_boxes": 36,
+ "Electricity_sens_top_counts": {
+  "optuna": 36
+ },
+ "Electricity_sens_rank_random": [
+  3.9,
+  4.8
+ ],
+ "Electricity_sens_rank_optuna": [
+  1.1,
+  1.6
+ ],
+ "Electricity_sens_rank_nsga2": [
+  2.9,
+  3.7
+ ],
+ "Electricity_sens_rank_mopso": [
+  2.5,
+  3.4
+ ],
+ "Electricity_sens_rank_who": [
+  4.3,
+  5.7
+ ],
+ "Electricity_sens_rank_seq": [
+  3.6,
+  4.4
+ ],
+ "UCI_shared_first10": 10,
+ "UCI_seq_eq_mopso_first20": 10,
+ "UCI_unique_random": [
+  100,
+  100.0,
+  100
+ ],
+ "UCI_unique_optuna": [
+  100,
+  100.0,
+  100
+ ],
+ "UCI_unique_nsga2": [
+  95,
+  99.0,
+  100
+ ],
+ "UCI_unique_mopso": [
+  96,
+  98.5,
+  100
+ ],
+ "UCI_unique_who": [
+  89,
+  91.5,
+  98
+ ],
+ "UCI_unique_seq": [
+  94,
+  95.5,
+  98
+ ],
+ "UCI_best_val_overall": 0.4497833916764922,
+ "Electricity_shared_first10": 10,
+ "Electricity_seq_eq_mopso_first20": 10,
+ "Electricity_unique_random": [
+  100,
+  100.0,
+  100
+ ],
+ "Electricity_unique_optuna": [
+  100,
+  100.0,
+  100
+ ],
+ "Electricity_unique_nsga2": [
+  98,
+  99.0,
+  100
+ ],
+ "Electricity_unique_mopso": [
+  97,
+  100.0,
+  100
+ ],
+ "Electricity_unique_who": [
+  85,
+  93.0,
+  94
+ ],
+ "Electricity_unique_seq": [
+  91,
+  95.5,
+  100
+ ],
+ "Electricity_best_val_overall": 3.838547011035433,
+ "UCI_max_val_refit_diff": 1.3233858453531866e-12,
+ "Electricity_max_val_refit_diff": 1.5051071500238322e-11,
+ "Electricity29_max_val_refit_diff": 2.588684822057985e-11,
+ "Electricity_ridge_alpha": "{'alpha': 56.23413251903491}",
+ "Electricity_xgb_seeds_done": 1,
+ "UCI_lgbm_n_estimators_range": [
+  122,
+  299
+ ],
+ "UCI_lgbm_wide_n_estimators_range": [
+  363,
+  945
+ ],
+ "UCI_narrow_vs_wide_p": 0.013671875,
+ "UCI_wide_better_seeds": 9,
+ "UCI_narrow_vs_default_pct": -1.0370867571684705,
+ "UCI_wide_vs_default_pct": -1.5148201370728365,
+ "Electricity_lightgbm_n_estimators_range": [
+  182,
+  288
+ ],
+ "Electricity_lightgbm_wide_n_estimators_range": [
+  474,
+  995
+ ],
+ "Electricity_narrow_vs_wide_p": 0.001953125,
+ "Electricity_wide_better_seeds": 10,
+ "Electricity_narrow_vs_default_pct": -2.8838005693205604,
+ "Electricity_wide_vs_default_pct": -4.8206232140278304,
+ "UCI_trunc_spearman_leaves_latency": 0.9958720330237358,
+ "UCI_trunc_spearman_leaves_kb": 1.0,
+ "UCI_kb_per_leaf_median": 0.09422300344378096,
+ "UCI_spearman_leaves_kb_selected": 0.9981230781533353,
+ "Electricity_kb_per_leaf_median": 0.09780551866175412,
+ "Electricity_spearman_leaves_kb_selected": 0.9976881188565782,
+ "UCI_rolling_fold_sizes": null,
+ "UCI_shap_top5_default": [
+  "Global_intensity_lag0",
+  "Sub_metering_3_lag0",
+  "hr_cos",
+  "Global_active_power_lag0",
+  "hr_sin"
+ ],
+ "UCI_shap_share_global_intensity_lag0": 0.3716347338040346,
+ "UCI_accurate_at_cap_frac": 0.16666666666666666,
+ "UCI_accurate_median_trees": 241.0,
+ "UCI_compact_median_trees": 101.5,
+ "Electricity_accurate_at_cap_frac": 0.13333333333333333,
+ "Electricity_accurate_median_trees": 225.0,
+ "Electricity_compact_median_trees": 122.0
+}

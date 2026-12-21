@@ -1,0 +1,3102 @@
+[
+ {
+  "type": "paper-conference",
+  "title": "Gradient boosting algorithms for day-ahead residential load forecasting of individual household",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Saleptsis",
+    "given": "Marios",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Mussetta",
+    "given": "Marco",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Leva",
+    "given": "Sonia",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "Proc. Int. Conf. Clean Elect. Power (ICCEP)",
+  "container-title-short": "Proc. Int. Conf. Clean Elect. Power (ICCEP)",
+  "event-place": "Villasimius, Italy",
+  "publisher-place": "Villasimius, Italy",
+  "page": "975-980",
+  "issued": {
+   "date-parts": [
+    [
+     "2025"
+    ]
+   ]
+  },
+  "DOI": "10.1109/ICCEP65222.2025.11143745",
+  "id": "iccep2025",
+  "citation-number": "1"
+ },
+ {
+  "type": "paper-conference",
+  "title": "Application of machine learning models on individual household electric power consumption",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Abdelfattah",
+    "given": "Eman",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Bowlyn",
+    "given": "Kevin",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "Proc. IEEE World AI IoT Congr. (AIIoT)",
+  "container-title-short": "Proc. IEEE World AI IoT Congr. (AIIoT)",
+  "event-place": "Seattle, WA, USA",
+  "publisher-place": "Seattle, WA, USA",
+  "page": "143-146",
+  "issued": {
+   "date-parts": [
+    [
+     "2023"
+    ]
+   ]
+  },
+  "DOI": "10.1109/AIIoT58121.2023.10174456",
+  "id": "aiiot2023",
+  "citation-number": "2"
+ },
+ {
+  "type": "article-journal",
+  "title": "LARSI-TPE-XGB: Short-term load forecasting by load-adaptive relative strength index and fusion of tree-structured Parzen estimator and XGBoost",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Liu",
+    "given": "Jin-Xian",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Leu",
+    "given": "Jenq-Shiou",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Transactions on Power Delivery",
+  "container-title-short": "IEEE Trans. Power Deliv.",
+  "journalAbbreviation": "IEEE Trans. Power Deliv.",
+  "volume": "40",
+  "issue": "3",
+  "page": "1318-1330",
+  "issued": {
+   "date-parts": [
+    [
+     "2025",
+     "6"
+    ]
+   ]
+  },
+  "DOI": "10.1109/TPWRD.2025.3545638",
+  "id": "larsi2025",
+  "citation-number": "3"
+ },
+ {
+  "type": "paper-conference",
+  "title": "LightGBM: A highly efficient gradient boosting decision tree",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Ke",
+    "given": "Guolin",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Meng",
+    "given": "Qi",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Finley",
+    "given": "Thomas",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Wang",
+    "given": "Taifeng",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Chen",
+    "given": "Wei",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Ma",
+    "given": "Weidong",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Ye",
+    "given": "Qiwei",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Liu",
+    "given": "Tie-Yan",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "Proc. Adv. Neural Inf. Process. Syst. (NeurIPS)",
+  "container-title-short": "Proc. Adv. Neural Inf. Process. Syst. (NeurIPS)",
+  "event-place": "Long Beach, CA, USA",
+  "publisher-place": "Long Beach, CA, USA",
+  "volume": "30",
+  "page": "3146-3154",
+  "issued": {
+   "date-parts": [
+    [
+     "2017"
+    ]
+   ]
+  },
+  "id": "ke",
+  "citation-number": "4"
+ },
+ {
+  "type": "article-journal",
+  "title": "Short-term load forecasting method based on feature preference strategy and LightGBM-XGboost",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Yao",
+    "given": "Xiaotong",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Fu",
+    "given": "Xiaoli",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Zong",
+    "given": "Chaofei",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Access",
+  "container-title-short": "IEEE Access",
+  "journalAbbreviation": "IEEE Access",
+  "volume": "10",
+  "page": "75257-75268",
+  "issued": {
+   "date-parts": [
+    [
+     "2022"
+    ]
+   ]
+  },
+  "DOI": "10.1109/ACCESS.2022.3192011",
+  "id": "yao",
+  "citation-number": "5"
+ },
+ {
+  "type": "paper-conference",
+  "title": "Short-term load forecasting based on echo state network and LightGBM",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Miao",
+    "given": "Yuwang",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Zhu",
+    "given": "Jizhong",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Dong",
+    "given": "Hanjiang",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Chen",
+    "given": "Ziyu",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Li",
+    "given": "Shenglin",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Wen",
+    "given": "Xiyu",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "Proc. IEEE Int. Conf. Predictive Control Elect. Drives Power Electron. (PRECEDE)",
+  "container-title-short": "Proc. IEEE Int. Conf. Predictive Control Elect. Drives Power Electron. (PRECEDE)",
+  "event-place": "Wuhan, China",
+  "publisher-place": "Wuhan, China",
+  "page": "1-6",
+  "issued": {
+   "date-parts": [
+    [
+     "2023"
+    ]
+   ]
+  },
+  "DOI": "10.1109/PRECEDE57319.2023.10174609",
+  "id": "miao2023",
+  "citation-number": "6"
+ },
+ {
+  "type": "article-journal",
+  "title": "Energy consumption prediction based on LightGBM empowered with eXplainable artificial intelligence",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Munir",
+    "given": "Sundus",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Pradhan",
+    "given": "Manas Ranjan",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Abbas",
+    "given": "Sagheer",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Khan",
+    "given": "Muhammad Adnan",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Access",
+  "container-title-short": "IEEE Access",
+  "journalAbbreviation": "IEEE Access",
+  "volume": "12",
+  "page": "91263-91271",
+  "issued": {
+   "date-parts": [
+    [
+     "2024"
+    ]
+   ]
+  },
+  "DOI": "10.1109/ACCESS.2024.3418967",
+  "id": "munir",
+  "citation-number": "7"
+ },
+ {
+  "type": "article-journal",
+  "title": "Explainable retail demand forecasting: A hybrid LightGBM-SHAP framework for inventory optimization",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Mishra",
+    "given": "Lalit Narayan",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Senapati",
+    "given": "Biswaranjan",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Nayak",
+    "given": "Saroj Kumar",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Rangari",
+    "given": "Amit J.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Access",
+  "container-title-short": "IEEE Access",
+  "journalAbbreviation": "IEEE Access",
+  "volume": "14",
+  "page": "43613-43633",
+  "issued": {
+   "date-parts": [
+    [
+     "2026"
+    ]
+   ]
+  },
+  "DOI": "10.1109/ACCESS.2026.3675540",
+  "id": "retail2026",
+  "citation-number": "8"
+ },
+ {
+  "type": "article-journal",
+  "title": "Residential building energy usage prediction using Bayesian-based optimized XGBoost algorithm",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Baqer",
+    "given": "Nabaa Riyadh",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Rashidi-Khazaee",
+    "given": "Parviz",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Access",
+  "container-title-short": "IEEE Access",
+  "journalAbbreviation": "IEEE Access",
+  "volume": "13",
+  "page": "36036-36049",
+  "issued": {
+   "date-parts": [
+    [
+     "2025"
+    ]
+   ]
+  },
+  "DOI": "10.1109/ACCESS.2025.3544699",
+  "id": "baqer",
+  "citation-number": "9"
+ },
+ {
+  "type": "paper-conference",
+  "title": "Hyperparameter tuning of LSTM load forecasting model based on segmented Bayesian optimization",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Xu",
+    "given": "Junjie",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Feng",
+    "given": "Yu",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Alauddin",
+    "given": "MD",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Fan",
+    "given": "Wenmin",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "Proc. 7th Int. Conf. Ind. Artif. Intell. (IAI)",
+  "container-title-short": "Proc. 7th Int. Conf. Ind. Artif. Intell. (IAI)",
+  "event-place": "Shenyang, China",
+  "publisher-place": "Shenyang, China",
+  "page": "1-6",
+  "issued": {
+   "date-parts": [
+    [
+     "2025"
+    ]
+   ]
+  },
+  "DOI": "10.1109/IAI68403.2025.11277141",
+  "id": "xu2025",
+  "citation-number": "10"
+ },
+ {
+  "type": "article-journal",
+  "title": "Fine tuning hyperparameters of deep learning models using metaheuristic accelerated particle swarm optimization algorithm",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Emara",
+    "given": "Abdel-Hamid M.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Atteia",
+    "given": "Ghada",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Alkhateeb",
+    "given": "Jawad Hasan",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Access",
+  "container-title-short": "IEEE Access",
+  "journalAbbreviation": "IEEE Access",
+  "volume": "13",
+  "page": "134506-134518",
+  "issued": {
+   "date-parts": [
+    [
+     "2025"
+    ]
+   ]
+  },
+  "DOI": "10.1109/ACCESS.2025.3591403",
+  "id": "emara",
+  "citation-number": "11"
+ },
+ {
+  "type": "article-journal",
+  "title": "Short-term load forecasting in smart grids using hybrid deep learning",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Asiri",
+    "given": "Mashael M.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Aldehim",
+    "given": "Ghadah",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Alotaibi",
+    "given": "Faiz Abdullah",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Alnfiai",
+    "given": "Mrim M.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Assiri",
+    "given": "Mohammed",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Mahmud",
+    "given": "Ahmed",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Access",
+  "container-title-short": "IEEE Access",
+  "journalAbbreviation": "IEEE Access",
+  "volume": "12",
+  "page": "23504-23513",
+  "issued": {
+   "date-parts": [
+    [
+     "2024"
+    ]
+   ]
+  },
+  "DOI": "10.1109/ACCESS.2024.3358182",
+  "id": "asiri2024",
+  "citation-number": "12"
+ },
+ {
+  "type": "paper-conference",
+  "title": "Research on short-term power load machine learning prediction model based on hyperparameter optimization",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Deng",
+    "given": "Bowei",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "Proc. Int. Conf. Electron. Devices, Comput. Sci. (ICEDCS)",
+  "container-title-short": "Proc. Int. Conf. Electron. Devices, Comput. Sci. (ICEDCS)",
+  "event-place": "Marseille, France",
+  "publisher-place": "Marseille, France",
+  "page": "361-367",
+  "issued": {
+   "date-parts": [
+    [
+     "2024"
+    ]
+   ]
+  },
+  "DOI": "10.1109/ICEDCS64328.2024.00070",
+  "id": "icedcs2024",
+  "citation-number": "13"
+ },
+ {
+  "type": "paper-conference",
+  "title": "Two-stage deep compression for edge load forecasting model deployment",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Liu",
+    "given": "Shuaiwei",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "Proc. IEEE PES Innov. Smart Grid Technol. Asia (ISGT Asia)",
+  "container-title-short": "Proc. IEEE PES Innov. Smart Grid Technol. Asia (ISGT Asia)",
+  "event-place": "Guangzhou, China",
+  "publisher-place": "Guangzhou, China",
+  "page": "728-733",
+  "issued": {
+   "date-parts": [
+    [
+     "2025"
+    ]
+   ]
+  },
+  "DOI": "10.1109/ISGTAsia63446.2025.11431273",
+  "id": "liu2025",
+  "citation-number": "14"
+ },
+ {
+  "type": "article-journal",
+  "title": "Hierarchical multiobjective distributed deep learning for residential short-term electric load forecasting",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Sakuma",
+    "given": "Yuiko",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Nishi",
+    "given": "Hiroaki",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Access",
+  "container-title-short": "IEEE Access",
+  "journalAbbreviation": "IEEE Access",
+  "volume": "10",
+  "page": "69950-69962",
+  "issued": {
+   "date-parts": [
+    [
+     "2022"
+    ]
+   ]
+  },
+  "DOI": "10.1109/ACCESS.2022.3187687",
+  "id": "sakuma2022",
+  "citation-number": "15"
+ },
+ {
+  "type": "article-journal",
+  "title": "Electric load forecasting for individual households via spatial-temporal knowledge distillation",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Lin",
+    "given": "Weixuan",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Wu",
+    "given": "Di",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Jenkin",
+    "given": "Michael",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Transactions on Power Systems",
+  "container-title-short": "IEEE Trans. Power Syst.",
+  "journalAbbreviation": "IEEE Trans. Power Syst.",
+  "volume": "40",
+  "issue": "1",
+  "page": "572-584",
+  "issued": {
+   "date-parts": [
+    [
+     "2025",
+     "1"
+    ]
+   ]
+  },
+  "DOI": "10.1109/TPWRS.2024.3393926",
+  "id": "kd2025",
+  "citation-number": "16"
+ },
+ {
+  "type": "article-journal",
+  "title": "Optimizing random forest-based inference on RISC-V MCUs at the extreme edge",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Tabanelli",
+    "given": "Enrico",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Tagliavini",
+    "given": "Giuseppe",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Benini",
+    "given": "Luca",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+  "container-title-short": "IEEE Trans. Comput.-Aided Design Integr. Circuits Syst.",
+  "journalAbbreviation": "IEEE Trans. Comput.-Aided Design Integr. Circuits Syst.",
+  "volume": "41",
+  "issue": "11",
+  "page": "4516-4526",
+  "issued": {
+   "date-parts": [
+    [
+     "2022",
+     "11"
+    ]
+   ]
+  },
+  "DOI": "10.1109/TCAD.2022.3199903",
+  "id": "tabanelli2022",
+  "citation-number": "17"
+ },
+ {
+  "type": "article-journal",
+  "title": "Dynamic decision tree ensembles for energy-efficient inference on IoT edge nodes",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Daghero",
+    "given": "Francesco",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Burrello",
+    "given": "Alessio",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Macii",
+    "given": "Enrico",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Montuschi",
+    "given": "Paolo",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Poncino",
+    "given": "Massimo",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Jahier Pagliari",
+    "given": "Daniele",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Internet of Things Journal",
+  "container-title-short": "IEEE Internet Things J.",
+  "journalAbbreviation": "IEEE Internet Things J.",
+  "volume": "11",
+  "issue": "1",
+  "page": "742-757",
+  "issued": {
+   "date-parts": [
+    [
+     "2024",
+     "1"
+    ]
+   ]
+  },
+  "DOI": "10.1109/JIOT.2023.3286276",
+  "id": "daghero2024",
+  "citation-number": "18"
+ },
+ {
+  "type": "paper-conference",
+  "title": "Multi-objective machine training based on Bayesian hyperparameter tuning",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Zufiria",
+    "given": "Pedro J.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Borrajo",
+    "given": "Carlos",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Taibo",
+    "given": "Miguel",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "Proc. Int. Joint Conf. Neural Netw. (IJCNN)",
+  "container-title-short": "Proc. Int. Joint Conf. Neural Netw. (IJCNN)",
+  "event-place": "Gold Coast, Australia",
+  "publisher-place": "Gold Coast, Australia",
+  "page": "1-7",
+  "issued": {
+   "date-parts": [
+    [
+     "2023"
+    ]
+   ]
+  },
+  "DOI": "10.1109/IJCNN54540.2023.10191772",
+  "id": "ijcnn2023",
+  "citation-number": "19"
+ },
+ {
+  "type": "article-journal",
+  "title": "A survey on evolutionary neural architecture search",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Liu",
+    "given": "Yuqiao",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Sun",
+    "given": "Yanan",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Xue",
+    "given": "Bing",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Zhang",
+    "given": "Mengjie",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Yen",
+    "given": "Gary G.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Tan",
+    "given": "Kay Chen",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Transactions on Neural Networks and Learning Systems",
+  "container-title-short": "IEEE Trans. Neural Netw. Learn. Syst.",
+  "journalAbbreviation": "IEEE Trans. Neural Netw. Learn. Syst.",
+  "volume": "34",
+  "issue": "2",
+  "page": "550-570",
+  "issued": {
+   "date-parts": [
+    [
+     "2023",
+     "2"
+    ]
+   ]
+  },
+  "DOI": "10.1109/TNNLS.2021.3100554",
+  "id": "tnnls2023",
+  "citation-number": "20"
+ },
+ {
+  "type": "article-journal",
+  "title": "Neural architecture search based on a multi-objective evolutionary algorithm with probability stack",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Xue",
+    "given": "Yu",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Chen",
+    "given": "Chen",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Słowik",
+    "given": "Adam",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Transactions on Evolutionary Computation",
+  "container-title-short": "IEEE Trans. Evol. Comput.",
+  "journalAbbreviation": "IEEE Trans. Evol. Comput.",
+  "volume": "27",
+  "issue": "4",
+  "page": "778-786",
+  "issued": {
+   "date-parts": [
+    [
+     "2023",
+     "8"
+    ]
+   ]
+  },
+  "DOI": "10.1109/TEVC.2023.3252612",
+  "id": "tevcnas2023",
+  "citation-number": "21"
+ },
+ {
+  "type": "article-journal",
+  "title": "A fast and elitist multiobjective genetic algorithm: NSGA-II",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Deb",
+    "given": "K.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Pratap",
+    "given": "A.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Agarwal",
+    "given": "S.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Meyarivan",
+    "given": "T.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Transactions on Evolutionary Computation",
+  "container-title-short": "IEEE Trans. Evol. Comput.",
+  "journalAbbreviation": "IEEE Trans. Evol. Comput.",
+  "volume": "6",
+  "issue": "2",
+  "page": "182-197",
+  "issued": {
+   "date-parts": [
+    [
+     "2002",
+     "4"
+    ]
+   ]
+  },
+  "DOI": "10.1109/4235.996017",
+  "id": "deb",
+  "citation-number": "22"
+ },
+ {
+  "type": "article-journal",
+  "title": "Multiobjective tree-structured Parzen estimator",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Ozaki",
+    "given": "Yoshihiko",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Tanigaki",
+    "given": "Yuki",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Watanabe",
+    "given": "Shuhei",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Nomura",
+    "given": "Masahiro",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Onishi",
+    "given": "Masaki",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "Journal of Artificial Intelligence Research",
+  "container-title-short": "J. Artif. Intell. Res.",
+  "journalAbbreviation": "J. Artif. Intell. Res.",
+  "volume": "73",
+  "page": "1209-1250",
+  "issued": {
+   "date-parts": [
+    [
+     "2022",
+     "4"
+    ]
+   ]
+  },
+  "DOI": "10.1613/jair.1.13188",
+  "id": "ozaki",
+  "citation-number": "23"
+ },
+ {
+  "type": "article-journal",
+  "title": "Handling multiple objectives with particle swarm optimization",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Coello Coello",
+    "given": "C. A.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Pulido",
+    "given": "G. T.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Lechuga",
+    "given": "M. S.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Transactions on Evolutionary Computation",
+  "container-title-short": "IEEE Trans. Evol. Comput.",
+  "journalAbbreviation": "IEEE Trans. Evol. Comput.",
+  "volume": "8",
+  "issue": "3",
+  "page": "256-279",
+  "issued": {
+   "date-parts": [
+    [
+     "2004",
+     "6"
+    ]
+   ]
+  },
+  "DOI": "10.1109/TEVC.2004.826067",
+  "id": "coello",
+  "citation-number": "24"
+ },
+ {
+  "type": "article-journal",
+  "title": "Wild horse optimizer: A new meta-heuristic algorithm for solving engineering optimization problems",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Naruei",
+    "given": "Iraj",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Keynia",
+    "given": "Farshid",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "Engineering with Computers",
+  "container-title-short": "Eng. Comput.",
+  "journalAbbreviation": "Eng. Comput.",
+  "volume": "38",
+  "issue": "Suppl 4",
+  "page": "3025-3056",
+  "issued": {
+   "date-parts": [
+    [
+     "2022",
+     "10"
+    ]
+   ]
+  },
+  "DOI": "10.1007/s00366-021-01438-z",
+  "id": "naruei",
+  "citation-number": "25"
+ },
+ {
+  "type": "paper-conference",
+  "title": "Multi-objective optimization for wind farm based on improved wild horse optimizer",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Bin",
+    "given": "Shiyang",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "He",
+    "given": "Xiucheng",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Qiu",
+    "given": "Yukun",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Zhao",
+    "given": "Jianyong",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Nian",
+    "given": "Heng",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "Proc. 3rd Power Syst. Green Energy Conf. (PSGEC)",
+  "container-title-short": "Proc. 3rd Power Syst. Green Energy Conf. (PSGEC)",
+  "event-place": "Shanghai, China",
+  "publisher-place": "Shanghai, China",
+  "page": "186-190",
+  "issued": {
+   "date-parts": [
+    [
+     "2023"
+    ]
+   ]
+  },
+  "DOI": "10.1109/PSGEC58411.2023.10255956",
+  "id": "bin2023",
+  "citation-number": "26"
+ },
+ {
+  "type": "paper-conference",
+  "title": "Wild horse optimizer based optimal allocation of DG and capacitor bank for unbalanced distribution system in presence of plugged-in EV",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Mondal",
+    "given": "Sourav",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "De",
+    "given": "Mala",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "Proc. IEEE IAS Global Conf. Emerg. Technol. (GlobConET)",
+  "container-title-short": "Proc. IEEE IAS Global Conf. Emerg. Technol. (GlobConET)",
+  "event-place": "Arad, Romania",
+  "publisher-place": "Arad, Romania",
+  "page": "423-428",
+  "issued": {
+   "date-parts": [
+    [
+     "2022"
+    ]
+   ]
+  },
+  "DOI": "10.1109/GlobConET53749.2022.9872375",
+  "id": "mondal2022",
+  "citation-number": "27"
+ },
+ {
+  "type": "paper-conference",
+  "title": "An adaptive penalty factor approach for cost-emission oriented economic dispatch problem using wild horse optimizer",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Aljundi",
+    "given": "Abdulghani",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Abu-Hamad",
+    "given": "Jumana",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Kanan",
+    "given": "Awos",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "Proc. 8th Int. Symp. Innov. Approaches Smart Technol. (ISAS)",
+  "container-title-short": "Proc. 8th Int. Symp. Innov. Approaches Smart Technol. (ISAS)",
+  "event-place": "Istanbul, Türkiye",
+  "publisher-place": "Istanbul, Türkiye",
+  "page": "1-6",
+  "issued": {
+   "date-parts": [
+    [
+     "2024"
+    ]
+   ]
+  },
+  "DOI": "10.1109/ISAS64331.2024.10845361",
+  "id": "aljundi2024",
+  "citation-number": "28"
+ },
+ {
+  "type": "article-journal",
+  "title": "Particle swarm optimization and random search for convolutional neural architecture search",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Deligkaris",
+    "given": "Kosmas",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Access",
+  "container-title-short": "IEEE Access",
+  "journalAbbreviation": "IEEE Access",
+  "volume": "12",
+  "page": "91229-91241",
+  "issued": {
+   "date-parts": [
+    [
+     "2024"
+    ]
+   ]
+  },
+  "DOI": "10.1109/ACCESS.2024.3420870",
+  "id": "psors2024",
+  "citation-number": "29"
+ },
+ {
+  "type": "article-journal",
+  "title": "From local explanations to global understanding with explainable AI for trees",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Lundberg",
+    "given": "Scott M.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Erion",
+    "given": "Gabriel",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Chen",
+    "given": "Hugh",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "DeGrave",
+    "given": "Alex",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Prutkin",
+    "given": "Jordan M.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Nair",
+    "given": "Bala",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Katz",
+    "given": "Ronit",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Himmelfarb",
+    "given": "Jonathan",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Bansal",
+    "given": "Nisha",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Lee",
+    "given": "Su-In",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "Nature Machine Intelligence",
+  "container-title-short": "Nat. Mach. Intell.",
+  "journalAbbreviation": "Nat. Mach. Intell.",
+  "volume": "2",
+  "issue": "1",
+  "page": "56-67",
+  "issued": {
+   "date-parts": [
+    [
+     "2020",
+     "1"
+    ]
+   ]
+  },
+  "DOI": "10.1038/s42256-019-0138-9",
+  "id": "lundberg2020",
+  "citation-number": "30"
+ },
+ {
+  "type": "article-journal",
+  "title": "Enhancing household energy consumption predictions through explainable AI frameworks",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Bhandary",
+    "given": "Aakash",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Dobariya",
+    "given": "Vruti",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Yenduri",
+    "given": "Gokul",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Jhaveri",
+    "given": "Rutvij H.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Gochhait",
+    "given": "Saikat",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Benedetto",
+    "given": "Francesco",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Access",
+  "container-title-short": "IEEE Access",
+  "journalAbbreviation": "IEEE Access",
+  "volume": "12",
+  "page": "36764-36777",
+  "issued": {
+   "date-parts": [
+    [
+     "2024"
+    ]
+   ]
+  },
+  "DOI": "10.1109/ACCESS.2024.3373552",
+  "id": "bhandary",
+  "citation-number": "31"
+ },
+ {
+  "type": "article-journal",
+  "title": "Explainable AI framework using XGBoost with SHAP and LIME for multi-scale household energy forecasting",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Devanathan",
+    "given": "B.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Jnana Varshitha",
+    "given": "K.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Pavan Kumar",
+    "given": "L.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Lakshmanan",
+    "given": "S. A.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Krishna Prakash",
+    "given": "N.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Access",
+  "container-title-short": "IEEE Access",
+  "journalAbbreviation": "IEEE Access",
+  "volume": "13",
+  "page": "149750-149764",
+  "issued": {
+   "date-parts": [
+    [
+     "2025"
+    ]
+   ]
+  },
+  "DOI": "10.1109/ACCESS.2025.3602673",
+  "id": "devanathan",
+  "citation-number": "32"
+ },
+ {
+  "type": "article-journal",
+  "title": "Daily load forecasting using explainable AI-driven method with integrated error correlation",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Thu Thu Tun",
+    "given": "Ei",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Chapagain",
+    "given": "Kamal",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Pyae Phyo",
+    "given": "Pyae",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Byun",
+    "given": "Yung-Cheol",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Seng",
+    "given": "Vannak",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Chhom",
+    "given": "Panharith",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Jeenanunta",
+    "given": "Chawalit",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Access",
+  "container-title-short": "IEEE Access",
+  "journalAbbreviation": "IEEE Access",
+  "volume": "13",
+  "page": "207496-207510",
+  "issued": {
+   "date-parts": [
+    [
+     "2025"
+    ]
+   ]
+  },
+  "DOI": "10.1109/ACCESS.2025.3640843",
+  "id": "tun2025",
+  "citation-number": "33"
+ },
+ {
+  "type": "article-journal",
+  "title": "Improving load forecasting with feature selection via XAI and expert-guided prompting",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Jang",
+    "given": "Moonjong",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Han",
+    "given": "Seung-Ho",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Choi",
+    "given": "Ho-Jin",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "An",
+    "given": "Byoung-Woong",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Access",
+  "container-title-short": "IEEE Access",
+  "journalAbbreviation": "IEEE Access",
+  "volume": "13",
+  "page": "216984-217010",
+  "issued": {
+   "date-parts": [
+    [
+     "2025"
+    ]
+   ]
+  },
+  "DOI": "10.1109/ACCESS.2025.3637813",
+  "id": "jang2025",
+  "citation-number": "34"
+ },
+ {
+  "type": "article-journal",
+  "title": "Exploring consistent feature selection for software fault prediction: An XAI-based model-agnostic approach",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Khan",
+    "given": "Adam",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Ali",
+    "given": "Asad",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Khan",
+    "given": "Jahangir",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Ullah",
+    "given": "Fasee",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Faheem",
+    "given": "Muhammad",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Access",
+  "container-title-short": "IEEE Access",
+  "journalAbbreviation": "IEEE Access",
+  "volume": "13",
+  "page": "75493-75524",
+  "issued": {
+   "date-parts": [
+    [
+     "2025"
+    ]
+   ]
+  },
+  "DOI": "10.1109/ACCESS.2025.3558913",
+  "id": "khan2025",
+  "citation-number": "35"
+ },
+ {
+  "type": "paper-conference",
+  "title": "Stability and consistency analysis of SHAP and LIME explanations across machine learning models",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Airani",
+    "given": "Samarth Satish",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Sinha",
+    "given": "Sumana",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Bhat",
+    "given": "Shreya R",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Deepthi",
+    "given": "K.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "Proc. 5th Int. Conf. Emerg. Res. Electron., Comput. Sci. Technol. (ICERECT)",
+  "container-title-short": "Proc. 5th Int. Conf. Emerg. Res. Electron., Comput. Sci. Technol. (ICERECT)",
+  "event-place": "Mandya, India",
+  "publisher-place": "Mandya, India",
+  "page": "1-6",
+  "issued": {
+   "date-parts": [
+    [
+     "2025"
+    ]
+   ]
+  },
+  "DOI": "10.1109/ICERECT65215.2025.11378102",
+  "id": "icerect2025",
+  "citation-number": "36"
+ },
+ {
+  "type": "article-journal",
+  "title": "Temporal consistency and robustness of SHAP explanations for turbofan engine remaining useful life prediction",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Yeu",
+    "given": "Vireak",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Ahn",
+    "given": "Hyunchul",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Access",
+  "container-title-short": "IEEE Access",
+  "journalAbbreviation": "IEEE Access",
+  "volume": "14",
+  "page": "163189-163208",
+  "issued": {
+   "date-parts": [
+    [
+     "2026"
+    ]
+   ]
+  },
+  "DOI": "10.1109/ACCESS.2026.3745694",
+  "id": "rul2026",
+  "citation-number": "37"
+ },
+ {
+  "type": "article-journal",
+  "title": "Problems with SHAP and LIME in interpretable AI for education: A comparative study of post-hoc explanations and neural-symbolic rule extraction",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Hooshyar",
+    "given": "Danial",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Yang",
+    "given": "Yeongwook",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Access",
+  "container-title-short": "IEEE Access",
+  "journalAbbreviation": "IEEE Access",
+  "volume": "12",
+  "page": "137472-137490",
+  "issued": {
+   "date-parts": [
+    [
+     "2024"
+    ]
+   ]
+  },
+  "DOI": "10.1109/ACCESS.2024.3463948",
+  "id": "hooshyar2024",
+  "citation-number": "38"
+ },
+ {
+  "type": "article-journal",
+  "title": "Novel explainable CNN-LightGBM model for smartphone continuous authentication",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Kaur",
+    "given": "Damandeep",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Carvalho",
+    "given": "Glaucio H. S.",
+    "non-dropping-particle": "de",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Dividino",
+    "given": "Renata",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Woungang",
+    "given": "Isaac",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Anpalagan",
+    "given": "Alagan",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Access",
+  "container-title-short": "IEEE Access",
+  "journalAbbreviation": "IEEE Access",
+  "volume": "14",
+  "page": "45826-45843",
+  "issued": {
+   "date-parts": [
+    [
+     "2026"
+    ]
+   ]
+  },
+  "DOI": "10.1109/ACCESS.2026.3672372",
+  "id": "kaur",
+  "citation-number": "39"
+ },
+ {
+  "type": "paper-conference",
+  "title": "XGBoost: A scalable tree boosting system",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Chen",
+    "given": "Tianqi",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Guestrin",
+    "given": "Carlos",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "Proc. 22nd ACM SIGKDD Int. Conf. Knowl. Discov. Data Mining",
+  "container-title-short": "Proc. 22nd ACM SIGKDD Int. Conf. Knowl. Discov. Data Mining",
+  "event-place": "San Francisco, CA, USA",
+  "publisher-place": "San Francisco, CA, USA",
+  "page": "785-794",
+  "issued": {
+   "date-parts": [
+    [
+     "2016"
+    ]
+   ]
+  },
+  "DOI": "10.1145/2939672.2939785",
+  "id": "chen",
+  "citation-number": "40"
+ },
+ {
+  "type": "article-journal",
+  "title": "Deep learning algorithms and parallel distributed computing techniques for high-resolution load forecasting applying hyperparameter optimization",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Parizad",
+    "given": "Ali",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Hatziadoniu",
+    "given": "Constantine",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Systems Journal",
+  "container-title-short": "IEEE Syst. J.",
+  "journalAbbreviation": "IEEE Syst. J.",
+  "volume": "16",
+  "issue": "3",
+  "page": "3758-3769",
+  "issued": {
+   "date-parts": [
+    [
+     "2022",
+     "9"
+    ]
+   ]
+  },
+  "DOI": "10.1109/JSYST.2021.3130080",
+  "id": "parizad2022",
+  "citation-number": "41"
+ },
+ {
+  "type": "article-journal",
+  "title": "Large language model enhanced particle swarm optimization for hyperparameter tuning for deep learning models",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Hameed",
+    "given": "Saad",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Qolomany",
+    "given": "Basheer",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Belhaouari",
+    "given": "Samir Brahim",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Abdallah",
+    "given": "Mohamed",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Qadir",
+    "given": "Junaid",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Al-Fuqaha",
+    "given": "Ala",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Open Journal of the Computer Society",
+  "container-title-short": "IEEE Open J. Comput. Soc.",
+  "journalAbbreviation": "IEEE Open J. Comput. Soc.",
+  "volume": "6",
+  "page": "574-585",
+  "issued": {
+   "date-parts": [
+    [
+     "2025"
+    ]
+   ]
+  },
+  "DOI": "10.1109/OJCS.2025.3564493",
+  "id": "llmpso2025",
+  "citation-number": "42"
+ },
+ {
+  "type": "paper-conference",
+  "title": "Evaluating the effectiveness and efficiency of hyperparameter optimization algorithms for short-term electricity load forecasting",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Hakyemez",
+    "given": "Tugrul Cabir",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Adar",
+    "given": "Omer",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "Proc. Int. Conf. Elect. Comput. Eng. Res. (ICECER)",
+  "container-title-short": "Proc. Int. Conf. Elect. Comput. Eng. Res. (ICECER)",
+  "event-place": "Antananarivo, Madagascar",
+  "publisher-place": "Antananarivo, Madagascar",
+  "page": "1-6",
+  "issued": {
+   "date-parts": [
+    [
+     "2025"
+    ]
+   ]
+  },
+  "DOI": "10.1109/ICECER65523.2025.11400995",
+  "id": "hakyemez2025",
+  "citation-number": "43"
+ },
+ {
+  "type": "paper-conference",
+  "title": "Hyperparameter optimization techniques for enhanced machine learning energy forecasting: A comparative analysis",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Adib",
+    "given": "Amirhossein",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Nduka",
+    "given": "Onyema S.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "Proc. 13th Int. Conf. Smart Grid (icSmartGrid)",
+  "container-title-short": "Proc. 13th Int. Conf. Smart Grid (icSmartGrid)",
+  "event-place": "Glasgow, U.K.",
+  "publisher-place": "Glasgow, U.K.",
+  "page": "220-224",
+  "issued": {
+   "date-parts": [
+    [
+     "2025"
+    ]
+   ]
+  },
+  "DOI": "10.1109/icSmartGrid66138.2025.11071812",
+  "id": "adib2025",
+  "citation-number": "44"
+ },
+ {
+  "type": "article-journal",
+  "title": "Robust multiobjective particle swarm optimization with feedback compensation strategy",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Han",
+    "given": "Honggui",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Zhou",
+    "given": "Hao",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Huang",
+    "given": "Yanting",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Hou",
+    "given": "Ying",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Transactions on Cybernetics",
+  "container-title-short": "IEEE Trans. Cybern.",
+  "journalAbbreviation": "IEEE Trans. Cybern.",
+  "volume": "54",
+  "issue": "2",
+  "page": "1062-1074",
+  "issued": {
+   "date-parts": [
+    [
+     "2024",
+     "2"
+    ]
+   ]
+  },
+  "DOI": "10.1109/TCYB.2023.3336870",
+  "id": "han2024",
+  "citation-number": "45"
+ },
+ {
+  "type": "article-journal",
+  "title": "Improved multi-objective particle swarm optimization algorithm based on area division with application in multi-UAV task assignment",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Yafei",
+    "given": "Wang",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Liang",
+    "given": "Zhang",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Access",
+  "container-title-short": "IEEE Access",
+  "journalAbbreviation": "IEEE Access",
+  "volume": "11",
+  "page": "123519-123530",
+  "issued": {
+   "date-parts": [
+    [
+     "2023"
+    ]
+   ]
+  },
+  "DOI": "10.1109/ACCESS.2023.3328344",
+  "id": "mopsoarea2023",
+  "citation-number": "46"
+ },
+ {
+  "type": "article-journal",
+  "title": "Wild horse optimizer-based spiral updating for feature selection",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Ewees",
+    "given": "Ahmed A.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Ismail",
+    "given": "Fatma H.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Ghoniem",
+    "given": "Rania M.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Access",
+  "container-title-short": "IEEE Access",
+  "journalAbbreviation": "IEEE Access",
+  "volume": "10",
+  "page": "106258-106274",
+  "issued": {
+   "date-parts": [
+    [
+     "2022"
+    ]
+   ]
+  },
+  "DOI": "10.1109/ACCESS.2022.3211263",
+  "id": "whofs2022",
+  "citation-number": "47"
+ },
+ {
+  "type": "article-journal",
+  "title": "A survey on the hypervolume indicator in evolutionary multiobjective optimization",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Shang",
+    "given": "Ke",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Ishibuchi",
+    "given": "Hisao",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "He",
+    "given": "Linjun",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Pang",
+    "given": "Lie Meng",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Transactions on Evolutionary Computation",
+  "container-title-short": "IEEE Trans. Evol. Comput.",
+  "journalAbbreviation": "IEEE Trans. Evol. Comput.",
+  "volume": "25",
+  "issue": "1",
+  "page": "1-20",
+  "issued": {
+   "date-parts": [
+    [
+     "2021",
+     "2"
+    ]
+   ]
+  },
+  "DOI": "10.1109/TEVC.2020.3013290",
+  "id": "shang2021",
+  "citation-number": "48"
+ },
+ {
+  "type": "paper-conference",
+  "title": "Modified distance calculation in generational distance and inverted generational distance",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Ishibuchi",
+    "given": "Hisao",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Masuda",
+    "given": "Hiroyuki",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Tanigaki",
+    "given": "Yuki",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Nojima",
+    "given": "Yusuke",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "Proc. Int. Conf. Evol. Multi-Criterion Optim. (EMO)",
+  "container-title-short": "Proc. Int. Conf. Evol. Multi-Criterion Optim. (EMO)",
+  "event-place": "Guimarães, Portugal",
+  "publisher-place": "Guimarães, Portugal",
+  "page": "110-125",
+  "issued": {
+   "date-parts": [
+    [
+     "2015"
+    ]
+   ]
+  },
+  "DOI": "10.1007/978-3-319-15892-1_8",
+  "id": "ishibuchi",
+  "citation-number": "49"
+ },
+ {
+  "type": "article-journal",
+  "title": "Interpretable prediction of a decentralized smart grid based on machine learning and explainable artificial intelligence",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Cifci",
+    "given": "Ahmet",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Access",
+  "container-title-short": "IEEE Access",
+  "journalAbbreviation": "IEEE Access",
+  "volume": "13",
+  "page": "36285-36305",
+  "issued": {
+   "date-parts": [
+    [
+     "2025"
+    ]
+   ]
+  },
+  "DOI": "10.1109/ACCESS.2025.3543759",
+  "id": "grid2025",
+  "citation-number": "50"
+ },
+ {
+  "type": "article-journal",
+  "title": "An improved and explainable electricity price forecasting model via SHAP-based error compensation approach",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Heistrene",
+    "given": "Leena",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Belikov",
+    "given": "Juri",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Baimel",
+    "given": "Dmitry",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Katzir",
+    "given": "Liran",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Machlev",
+    "given": "Ram",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Levy",
+    "given": "Kfir",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Mannor",
+    "given": "Shie",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Levron",
+    "given": "Yoash",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Transactions on Artificial Intelligence",
+  "container-title-short": "IEEE Trans. Artif. Intell.",
+  "journalAbbreviation": "IEEE Trans. Artif. Intell.",
+  "volume": "6",
+  "issue": "1",
+  "page": "159-168",
+  "issued": {
+   "date-parts": [
+    [
+     "2025",
+     "1"
+    ]
+   ]
+  },
+  "DOI": "10.1109/TAI.2024.3455313",
+  "id": "heistrene",
+  "citation-number": "51"
+ },
+ {
+  "type": "paper-conference",
+  "title": "Interpretability vs accuracy: Stability using SHAP explanations under noisy training data",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Yadav",
+    "given": "Anurag",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Bathla",
+    "given": "Gaurav",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Wasoon",
+    "given": "Vikas",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "Proc. 1st Int. Conf. AI, Data Sci., Cyber Secur. Smart Manuf. Sustain. Develop. (ICADCS)",
+  "container-title-short": "Proc. 1st Int. Conf. AI, Data Sci., Cyber Secur. Smart Manuf. Sustain. Develop. (ICADCS)",
+  "event-place": "Gwalior, India",
+  "publisher-place": "Gwalior, India",
+  "page": "464-467",
+  "issued": {
+   "date-parts": [
+    [
+     "2026"
+    ]
+   ]
+  },
+  "DOI": "10.1109/ICADCS70036.2026.11583120",
+  "id": "icadcs2026",
+  "citation-number": "52"
+ },
+ {
+  "type": "paper-conference",
+  "title": "An AI framework for modelling and evaluating attribution methods in enhanced machine learning interpretability",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Cuzzocrea",
+    "given": "Alfredo",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Alahy Ratul",
+    "given": "Qudrat E",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Belmerabet",
+    "given": "Islam",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Serra",
+    "given": "Edoardo",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "Proc. IEEE 47th Annu. Comput., Softw., Appl. Conf. (COMPSAC)",
+  "container-title-short": "Proc. IEEE 47th Annu. Comput., Softw., Appl. Conf. (COMPSAC)",
+  "event-place": "Torino, Italy",
+  "publisher-place": "Torino, Italy",
+  "page": "1030-1036",
+  "issued": {
+   "date-parts": [
+    [
+     "2023"
+    ]
+   ]
+  },
+  "DOI": "10.1109/COMPSAC57700.2023.00158",
+  "id": "cuzzocrea2023",
+  "citation-number": "53"
+ },
+ {
+  "type": "dataset",
+  "title": "Individual household electric power consumption",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Hébrail",
+    "given": "G.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Bérard",
+    "given": "A.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "publisher": "UCI Machine Learning Repository",
+  "issued": {
+   "date-parts": [
+    [
+     "2006"
+    ]
+   ]
+  },
+  "DOI": "10.24432/C58K54",
+  "id": "hebrail",
+  "citation-number": "54"
+ },
+ {
+  "type": "dataset",
+  "title": "ElectricityLoadDiagrams20112014",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Trindade",
+    "given": "A.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "publisher": "UCI Machine Learning Repository",
+  "issued": {
+   "date-parts": [
+    [
+     "2015"
+    ]
+   ]
+  },
+  "DOI": "10.24432/C58C86",
+  "id": "trindade",
+  "citation-number": "55"
+ },
+ {
+  "type": "paper-conference",
+  "title": "Optuna: A next-generation hyperparameter optimization framework",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Akiba",
+    "given": "T.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Sano",
+    "given": "S.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Yanase",
+    "given": "T.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Ohta",
+    "given": "T.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Koyama",
+    "given": "M.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "Proc. 25th ACM SIGKDD Int. Conf. Knowl. Discov. Data Mining",
+  "container-title-short": "Proc. 25th ACM SIGKDD Int. Conf. Knowl. Discov. Data Mining",
+  "event-place": "Anchorage, AK, USA",
+  "publisher-place": "Anchorage, AK, USA",
+  "page": "2623-2631",
+  "issued": {
+   "date-parts": [
+    [
+     "2019"
+    ]
+   ]
+  },
+  "DOI": "10.1145/3292500.3330701",
+  "id": "akiba",
+  "citation-number": "56"
+ },
+ {
+  "type": "article-journal",
+  "title": "Pymoo: Multi-objective optimization in Python",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Blank",
+    "given": "J.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Deb",
+    "given": "K.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Access",
+  "container-title-short": "IEEE Access",
+  "volume": "8",
+  "page": "89497-89509",
+  "issued": {
+   "date-parts": [
+    [
+     "2020"
+    ]
+   ]
+  },
+  "DOI": "10.1109/ACCESS.2020.2990567",
+  "id": "blank",
+  "citation-number": "57"
+ },
+ {
+  "type": "paper-conference",
+  "title": "Particle swarm optimization",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Kennedy",
+    "given": "J.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Eberhart",
+    "given": "R.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "Proc. Int. Conf. Neural Netw. (ICNN)",
+  "container-title-short": "Proc. Int. Conf. Neural Netw. (ICNN)",
+  "event-place": "Perth, WA, Australia",
+  "publisher-place": "Perth, WA, Australia",
+  "volume": "4",
+  "page": "1942-1948",
+  "issued": {
+   "date-parts": [
+    [
+     "1995"
+    ]
+   ]
+  },
+  "DOI": "10.1109/ICNN.1995.488968",
+  "id": "kennedy",
+  "citation-number": "58"
+ },
+ {
+  "type": "article-journal",
+  "title": "A simple sequentially rejective multiple test procedure",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Holm",
+    "given": "S.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "Scand. J. Stat. Theory Appl.",
+  "container-title-short": "Scand. J. Stat. Theory Appl.",
+  "volume": "6",
+  "issue": "2",
+  "page": "65-70",
+  "issued": {
+   "date-parts": [
+    [
+     "1979"
+    ]
+   ]
+  },
+  "id": "holm",
+  "citation-number": "59"
+ },
+ {
+  "type": "paper-conference",
+  "title": "CatBoost: Unbiased boosting with categorical features",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Prokhorenkova",
+    "given": "L.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Gusev",
+    "given": "G.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Vorobev",
+    "given": "A.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Dorogush",
+    "given": "A. V.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Gulin",
+    "given": "A.",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "Proc. Adv. Neural Inf. Process. Syst. (NeurIPS)",
+  "container-title-short": "Proc. Adv. Neural Inf. Process. Syst. (NeurIPS)",
+  "event-place": "Montréal, QC, Canada",
+  "publisher-place": "Montréal, QC, Canada",
+  "volume": "31",
+  "page": "6638-6648",
+  "issued": {
+   "date-parts": [
+    [
+     "2018"
+    ]
+   ]
+  },
+  "id": "prokhorenkova",
+  "citation-number": "60"
+ },
+ {
+  "type": "paper-conference",
+  "title": "A weighted correlation index for rankings with ties",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Vigna",
+    "given": "Sebastiano",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "Proc. 24th Int. Conf. World Wide Web (WWW)",
+  "container-title-short": "Proc. 24th Int. Conf. World Wide Web (WWW)",
+  "event-place": "Florence, Italy",
+  "publisher-place": "Florence, Italy",
+  "page": "1166-1176",
+  "issued": {
+   "date-parts": [
+    [
+     "2015"
+    ]
+   ]
+  },
+  "DOI": "10.1145/2736277.2741088",
+  "id": "vigna",
+  "citation-number": "61"
+ },
+ {
+  "type": "article-journal",
+  "title": "An expensive many-objective optimization algorithm based on efficient expected hypervolume improvement",
+  "author": [
+   {
+    "dropping-particle": "",
+    "family": "Pang",
+    "given": "Yong",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Wang",
+    "given": "Yitang",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Zhang",
+    "given": "Shuai",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Lai",
+    "given": "Xiaonan",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Sun",
+    "given": "Wei",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   },
+   {
+    "dropping-particle": "",
+    "family": "Song",
+    "given": "Xueguan",
+    "non-dropping-particle": "",
+    "parse-names": false,
+    "suffix": ""
+   }
+  ],
+  "container-title": "IEEE Transactions on Evolutionary Computation",
+  "container-title-short": "IEEE Trans. Evol. Comput.",
+  "journalAbbreviation": "IEEE Trans. Evol. Comput.",
+  "volume": "27",
+  "issue": "6",
+  "page": "1822-1836",
+  "issued": {
+   "date-parts": [
+    [
+     "2023",
+     "12"
+    ]
+   ]
+  },
+  "DOI": "10.1109/TEVC.2022.3228516",
+  "id": "ehvi2023",
+  "citation-number": "62"
+ }
+]
