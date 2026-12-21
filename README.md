@@ -58,7 +58,7 @@ Two datasets are used: an hourly UCI household electricity dataset and an hourly
 
 ## Supplementary material (source of the manuscript values)
 
-The folder `supplementary/` holds the supplementary material of the manuscript: `Supplementary_Material.pdf` and `.docx` (Tables S1 to S9 and Section S1), the six manuscript figures and two supplementary figures (FigS1 and FigS2), the scripts, and the tables they write.. Several values in the manuscript come from runs made after the Colab experiments: the matched-space XGBoost and CatBoost searches on Electricity, the refits, the rolling-origin re-evaluation, the truncation of the wide models, the latency measurements on a two-core Intel Xeon machine, the SHAP computations, and the diagnostic searches. These runs read every CSV file with `float_precision="round_trip"`. The refits, the rolling-origin re-evaluation, and the truncation of the wide models reproduce the stored Colab values. The matched-space XGBoost and CatBoost searches on Electricity are new searches in the UCI space and differ slightly from the earlier Colab searches. `supplementary/README.md` describes every script and how to run it.
+The folder `supplementary/` holds the supplementary material of the manuscript: `Supplementary_Material.pdf` and `.docx` (Tables S1 to S9 and Section S1), the six manuscript figures and two supplementary figures (FigS1 and FigS2), the scripts, and the tables they write. Several values in the manuscript come from runs made after the Colab experiments: the matched-space XGBoost and CatBoost searches on Electricity, the refits, the rolling-origin re-evaluation, the truncation of the wide models, the latency measurements on a two-core Intel Xeon machine, the SHAP computations, and the diagnostic searches. These runs read every CSV file with `float_precision="round_trip"`. The refits, the rolling-origin re-evaluation, and the truncation of the wide models reproduce the stored Colab values. The matched-space XGBoost and CatBoost searches on Electricity are new searches in the UCI space and differ slightly from the earlier Colab searches. `supplementary/README.md` describes every script and how to run it.
 
 | Manuscript item | Files (paths inside `supplementary/`) |
 |---|---|
@@ -218,7 +218,7 @@ On both datasets, the compact MOPSO-WHO model shows the same level of LIME-SHAP 
 ## Reproducibility notes
 
 - Read `features_electricity.csv` with `pd.read_csv(..., float_precision="round_trip")`. The default pandas float parser can change the last bit of some values, which shifts LightGBM histogram bins and changes validation RMSE (about 4.136 instead of 4.1473).
-- With round-trip parsing, all 118 selected configurations (accurate and compact) reproduce their stored validation RMSE.
+- With round-trip parsing, all 118 selected configurations (accurate and compact) reproduce their stored validation RMSE. The count is 118 rather than 120 because WHO seeds 3 and 4 have no compact configuration: their lowest validation RMSE (4.2827 and 4.2158) lies above 1.01 times the default validation RMSE (4.1473, threshold about 4.1888).
 - Models are refit with `subsample_freq=1` and `random_state` equal to the run seed.
 - SHAP importances use `shap.TreeExplainer` on 1,000 test rows sampled with `random_state=0`.
 - Per-seed rho values in `xai_rho_recomputed.csv` differ from earlier stored values, but the method means match.
