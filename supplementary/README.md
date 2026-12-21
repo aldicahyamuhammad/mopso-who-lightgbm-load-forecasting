@@ -24,7 +24,7 @@ Every number in these tables is written by `scripts/make_supplementary_tables.py
 - `figures/`: the six manuscript figures (Fig01 to Fig06) at their final sizes, RGB PNG at 600 dpi, and two additional figures that the manuscript does not cite: the data splits (FigS1) and the rolling-origin re-evaluation (FigS2).
 - `references/`: the 62 cited references as BibTeX, RIS and CSL-JSON for import into Mendeley, and `crossref_metadata.json`, the Crossref record of each of the 59 DOIs (all resolve to the cited work; none is retracted). The three references without a DOI are LightGBM and CatBoost (NeurIPS proceedings) and Holm (1979). 50 of the 62 references are IEEE publications (80.6%), 45 of them published from 2022 to 2026.
 - `notebook/`: the recorded cells of the analyses, with their outputs (`mopso_revision_analysis.ipynb`, `notebook_revision_2026-12-09.ipynb`).
-- `inputs/`: `mopso_revisi_colab.ipynb`, a copy of the authors' Colab notebook `notebooks/mopso_revisi.ipynb`, which `scripts/hpo_core.py` reads (see `inputs/README.md`).
+- `inputs/`: `mopso_revisi_colab.ipynb`, which has the same code cells as the authors' Colab notebook `notebooks/mopso_revisi.ipynb` (only the cell outputs differ) and which `scripts/hpo_core.py` reads (see `inputs/README.md`).
 
 ## Scripts
 - `analysis.py`: recomputes the statistics of the manuscript from the stored result files; no model is trained. Run: `python -I analysis.py <mopso_revisi folder> <Colab Notebooks folder> <output folder>`
